@@ -14,3 +14,12 @@ Lecture09_Image_Processing_Labs/*/figures.zip
 Image Processing Bonus Project/Lab11/dataset_v2_split*.zip
 Image Processing Bonus Project/Lab11/data/
 Image Processing Bonus Project/Lab11/.venv/
+Final_Project/INSTRUCTIONS.md
+
+# Final_Project: venv, downloaded clean images, the user's real photos (not committed without permission), caches
+Final_Project/.venv/
+Final_Project/data/clean/*
+Final_Project/data/real/*
+!Final_Project/data/*/.gitkeep
+Final_Project/**/__pycache__/
+Final_Project/.pytest_cache/
