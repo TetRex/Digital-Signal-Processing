@@ -1,0 +1,4 @@
+,n_images,studded,non-studded,median_size (HxW)
+train,350,175,175,261x261
+val,76,38,38,261x261
+test,74,37,37,261x261

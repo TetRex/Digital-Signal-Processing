@@ -1,0 +1,11 @@
+classifier,Classical,Classical,Classical,YOLO,YOLO,YOLO
+preprocessing,clahe,none,restore,clahe,none,restore
+condition,,,,,,
+original,0.662,0.662,,0.878,0.905,
+blur_L5,0.676,0.703,0.649,0.851,0.905,0.932
+blur_L15,0.622,0.595,0.676,0.676,0.703,0.865
+blur_L25,0.554,0.554,0.622,0.595,0.595,0.743
+blur_L35,0.554,0.527,0.595,0.595,0.568,0.662
+dark_g1.5_s5,0.662,0.689,0.676,0.851,0.865,0.811
+dark_g2.5_s15,0.608,0.676,0.622,0.878,0.77,0.757
+combined,0.595,0.568,0.581,0.581,0.662,0.662

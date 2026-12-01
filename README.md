@@ -29,6 +29,7 @@ Each lecture is a self-contained folder. It holds the code, the figures it produ
 | 10 | Traditional filters vs AI (labs 7–8) | [Lecture10_Traditional Filter_vs_AI_Filters](Lecture10_Traditional%20Filter_vs_AI_Filters/) | one script per lab |
 | 11 | Image preprocessing: tire stud detector (lab 9) | [Lecture11_Image_signals_Preporocessing](Lecture11_Image_signals_Preporocessing/) | `Lab9/tire_stud_detector.m` |
 | 12 | Low-light enhancement with a pretrained network (lab 10) | [Lecture12_Low_Light_Image_Enhancement](Lecture12_Low_Light_Image_Enhancement/) | `Lab10/Lecture12_lab10_low_light.m` |
+| Final | Studded Tire Checkpoint: classical vision vs YOLO under blur, low light and noise (lab 11) | [Image Processing Bonus Project](Image%20Processing%20Bonus%20Project/Lab11/) | `Lab11/studded_tire_checkpoint.ipynb` (Python) |
 
 ### Labs
 
@@ -44,6 +45,7 @@ Each lecture is a self-contained folder. It holds the code, the figures it produ
 | 8 | Hybrid pipeline: K-means segmentation + SqueezeNet classification | [Lecture10 / Lab8](Lecture10_Traditional%20Filter_vs_AI_Filters/Lab8/) |
 | 9 | Tire stud detector: preprocessing and connected components | [Lecture11 / Lab9](Lecture11_Image_signals_Preporocessing/Lab9/) |
 | 10 | Learning to See in the Dark: pretrained low-light enhancement network | [Lecture12 / Lab10](Lecture12_Low_Light_Image_Enhancement/Lab10/) |
+| 11 | Final project: studded tire checkpoint (classical pipeline, YOLO, degradations, Wiener restoration, bootstrap CIs, memo) | [Image Processing Bonus Project / Lab11](Image%20Processing%20Bonus%20Project/Lab11/) |
 
 [Certificates](Certificates/) holds the signal processing and image processing course certificates (PDF).
 
@@ -59,6 +61,7 @@ Each lecture is a self-contained folder. It holds the code, the figures it produ
 | 10 | Deep Learning Toolbox and the *Deep Learning Toolbox Model for SqueezeNet Network* add-on |
 | 12 | Deep Learning Toolbox (the pretrained low-light model, about 22 MB, is downloaded on the first run) |
 | 07 | Python 3.10–3.12 with NumPy, SciPy, Matplotlib, pandas, librosa and soundfile (exact versions in the lecture's README) |
+| Lab 11 | Python 3.10–3.12 with Ultralytics (PyTorch), OpenCV, scikit-image, scikit-learn and pandas |
 
 ## Running the code
 
@@ -78,6 +81,7 @@ The scripts contain no local functions, so they also run section by section or w
 - **MATLAB sample images** (`cameraman.tif`, `peppers.png`, `rice.png`, `pout.tif`, `coins.png`, `printedtext.png`, …) ship with MATLAB and the Image Processing Toolbox. They are referenced by filename and not stored in this repository.
 - **Lecture 07** keeps one ESC-50 audio clip (`1-100032-A-0.wav`, CC0) in its `data/` folder. The full course dataset is not included. Attribution is in that lecture's README.
 - **Lecture 11 / Lab 9** includes the two tire photos supplied with the assignment.
+- **Lab 11** uses the course's 500-image studded/non-studded tire dataset and pretrained `best.pt` (YOLO11n-cls). The model is included; the dataset zip and the degraded images the notebook generates are not.
 - **Lecture 12 / Lab 10** includes the dark input photo supplied with the lab (`Example_03.png`) and its enhanced result. The pretrained model is not stored; the script downloads it to MATLAB's `tempdir`.
 
 ---
