@@ -29,7 +29,7 @@ Each lecture is a self-contained folder. It holds the code, the figures it produ
 | 10 | Traditional filters vs AI (labs 7–8) | [Lecture10_Traditional Filter_vs_AI_Filters](Lecture10_Traditional%20Filter_vs_AI_Filters/) | one script per lab |
 | 11 | Image preprocessing: tire stud detector (lab 9) | [Lecture11_Image_signals_Preporocessing](Lecture11_Image_signals_Preporocessing/) | `Lab9/tire_stud_detector.m` |
 | 12 | Low-light enhancement with a pretrained network (lab 10) | [Lecture12_Low_Light_Image_Enhancement](Lecture12_Low_Light_Image_Enhancement/) | `Lab10/Lecture12_lab10_low_light.m` |
-| Final | Studded Tire Checkpoint: classical vision vs YOLO under blur, low light and noise (lab 11) | [Image Processing Bonus Project](Image%20Processing%20Bonus%20Project/Lab11/) | `Lab11/studded_tire_checkpoint.ipynb` (Python) |
+| Final | Studded Tire Checkpoint: classical vision vs YOLO under blur, low light and noise (lab 11) | [Image Processing Bonus Project](Image%20Processing%20Bonus%20Project/Lab11/) | `Lab11/studded_tire_student_starter.ipynb` (Python) |
 
 ### Labs
 

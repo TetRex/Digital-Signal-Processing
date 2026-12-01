@@ -14,8 +14,7 @@ All numbers below come from the executed notebook. The test set has 74 images, s
 
 ## Files
 
-- [`studded_tire_checkpoint.ipynb`](studded_tire_checkpoint.ipynb): the executed notebook, with all code, outputs and written answers.
-- [`studded_tire_student_starter.ipynb`](studded_tire_student_starter.ipynb): the starter notebook as supplied (unchanged).
+- [`studded_tire_student_starter.ipynb`](studded_tire_student_starter.ipynb): the course's starter notebook, completed and executed. It holds all the code, the outputs, the written answers and the memo. The given helper functions and seeds are unchanged; only the `TODO` parts are filled in.
 - [`best.pt`](best.pt): the supplied YOLO11n-cls model (classes `nst`, `st`). It is used as is and not retrained.
 - `results/`: the figures and CSV tables written by the notebook. The main ones:
   - [`p6_results.csv`](results/p6_results.csv): accuracy, precision, recall, F1 and the accuracy CI for every classifier × condition × preprocessing.
@@ -32,7 +31,7 @@ The notebook needs Python 3.10–3.12 and runs on the CPU in about 5 minutes. Pu
 cd "Image Processing Bonus Project/Lab11"
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install ultralytics scikit-image scikit-learn opencv-python pandas matplotlib jupyter
-jupyter nbconvert --to notebook --execute --inplace studded_tire_checkpoint.ipynb   # or open it in Jupyter / Colab
+jupyter nbconvert --to notebook --execute --inplace studded_tire_student_starter.ipynb   # or open it in Jupyter / Colab
 ```
 
 Versions used for the committed outputs: Python 3.11, ultralytics 8.4.224, torch 2.15.0, OpenCV 5.1.0, scikit-image 0.26.0, scikit-learn 1.9.1. All seeds are fixed (`SEED = 42`, and `seed + i` for the noise on image *i*).
