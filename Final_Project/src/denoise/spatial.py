@@ -144,3 +144,64 @@ def gaussian_denoise(
         raise ValueError(f"unknown method {method!r}")
 
     return process_rgb(np.asarray(img, dtype=float), one_channel)
+
+
+# ---------------------------------------------------------------------------
+# Nonlinear spatial filters
+# ---------------------------------------------------------------------------
+
+
+def median_denoise(img: np.ndarray, size: int = 3) -> np.ndarray:
+    """Median filter over a ``size x size`` window (reference method: ``scipy.ndimage.median_filter``).
+
+    The median is a nonlinear order statistic: it removes impulsive outliers
+    and preserves step edges better than a linear low-pass filter of the same
+    size, but it erases fine texture and lines thinner than half the window.
+    """
+    from scipy import ndimage
+
+    return process_rgb(np.asarray(img, dtype=float), lambda x: ndimage.median_filter(x, size=size, mode="reflect"))
+
+
+def bilateral_denoise(
+    img: np.ndarray,
+    sigma_s: float = 2.0,
+    sigma_r: float = 0.1,
+    truncate: float = 2.0,
+) -> np.ndarray:
+    """Bilateral filter (Tomasi & Manduchi, 1998), vectorized implementation written here.
+
+        out(p) = sum_q w(p, q) y(q) / sum_q w(p, q),
+        w(p, q) = exp(-|p - q|^2 / (2 sigma_s^2)) * exp(-(y(p) - y(q))^2 / (2 sigma_r^2)).
+
+    The spatial weight is a Gaussian low-pass; the range weight switches off
+    neighbors whose intensity differs by much more than ``sigma_r``, so edges
+    are not averaged across. With ``sigma_r`` of a few noise sigmas, the
+    filter smooths noise but keeps edges; texture with contrast below
+    ``sigma_r`` is smoothed like noise. The loop runs over the window offsets;
+    each step is vectorized over all pixels.
+
+    Parameters
+    ----------
+    sigma_s : spatial standard deviation in pixels; window radius ``ceil(truncate * sigma_s)``.
+    sigma_r : range (intensity) standard deviation, 0..1 scale.
+    """
+    radius = int(np.ceil(truncate * sigma_s))
+
+    def one_channel(y: np.ndarray) -> np.ndarray:
+        padded = np.pad(y, radius, mode=BOUNDARY)
+        h, w = y.shape
+        num = np.zeros_like(y)
+        den = np.zeros_like(y)
+        for dy in range(-radius, radius + 1):
+            for dx in range(-radius, radius + 1):
+                w_s = np.exp(-(dy * dy + dx * dx) / (2.0 * sigma_s**2))
+                if w_s < np.exp(-0.5 * truncate**2):
+                    continue  # circular window
+                q = padded[radius + dy : radius + dy + h, radius + dx : radius + dx + w]
+                wgt = w_s * np.exp(-((q - y) ** 2) / (2.0 * sigma_r**2))
+                num += wgt * q
+                den += wgt
+        return num / den
+
+    return process_rgb(np.asarray(img, dtype=float), one_channel)
