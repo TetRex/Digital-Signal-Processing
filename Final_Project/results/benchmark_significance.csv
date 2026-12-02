@@ -1,0 +1,7 @@
+sigma,best,second,mean_diff_db,wins_best,n,wilcoxon_p
+0.02,nlm,wavelet_cs4,0.0298047,7,16,0.743561
+0.05,nlm,bilateral,0.629365,14,16,0.00335693
+0.08,nlm,wavelet_cs4,0.832804,15,16,6.10352e-05
+0.12,nlm,wavelet_cs4,0.822766,16,16,3.05176e-05
+0.16,nlm,wavelet_cs4,0.666945,14,16,0.000152588
+0.2,nlm,wavelet_cs4,0.409598,14,16,0.00628662

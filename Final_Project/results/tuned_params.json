@@ -1,0 +1,175 @@
+{
+  "awgn": {
+    "bilateral": {
+      "0.02": {
+        "sigma_r_factor": 1.5,
+        "sigma_s": 1.0
+      },
+      "0.05": {
+        "sigma_r_factor": 2.0,
+        "sigma_s": 1.5
+      },
+      "0.08": {
+        "sigma_r_factor": 2.0,
+        "sigma_s": 1.5
+      },
+      "0.12": {
+        "sigma_r_factor": 3.0,
+        "sigma_s": 1.5
+      },
+      "0.16": {
+        "sigma_r_factor": 3.0,
+        "sigma_s": 2.0
+      },
+      "0.2": {
+        "sigma_r_factor": 4.0,
+        "sigma_s": 2.0
+      }
+    },
+    "gaussian": {
+      "0.02": {
+        "sigma": 0.35
+      },
+      "0.05": {
+        "sigma": 0.5
+      },
+      "0.08": {
+        "sigma": 0.75
+      },
+      "0.12": {
+        "sigma": 1.0
+      },
+      "0.16": {
+        "sigma": 1.25
+      },
+      "0.2": {
+        "sigma": 1.5
+      }
+    },
+    "median": {
+      "0.02": {
+        "size": 3
+      },
+      "0.05": {
+        "size": 3
+      },
+      "0.08": {
+        "size": 3
+      },
+      "0.12": {
+        "size": 5
+      },
+      "0.16": {
+        "size": 7
+      },
+      "0.2": {
+        "size": 7
+      }
+    },
+    "nlm": {
+      "0.02": {
+        "h_factor": 0.4
+      },
+      "0.05": {
+        "h_factor": 0.6
+      },
+      "0.08": {
+        "h_factor": 0.6
+      },
+      "0.12": {
+        "h_factor": 0.6
+      },
+      "0.16": {
+        "h_factor": 0.6
+      },
+      "0.2": {
+        "h_factor": 0.6
+      }
+    },
+    "wavelet": {
+      "0.02": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      },
+      "0.05": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      },
+      "0.08": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      },
+      "0.12": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      },
+      "0.16": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      },
+      "0.2": {
+        "levels": 4,
+        "mode": "soft",
+        "rule": "bayes",
+        "wavelet": "sym8"
+      }
+    },
+    "wiener_freq": {
+      "0.02": {
+        "psd_smoothing": 32.0
+      },
+      "0.05": {
+        "psd_smoothing": 8.0
+      },
+      "0.08": {
+        "psd_smoothing": 8.0
+      },
+      "0.12": {
+        "psd_smoothing": 8.0
+      },
+      "0.16": {
+        "psd_smoothing": 8.0
+      },
+      "0.2": {
+        "psd_smoothing": 8.0
+      }
+    },
+    "wiener_local": {
+      "0.02": {
+        "window": 3
+      },
+      "0.05": {
+        "window": 5
+      },
+      "0.08": {
+        "window": 5
+      },
+      "0.12": {
+        "window": 7
+      },
+      "0.16": {
+        "window": 7
+      },
+      "0.2": {
+        "window": 9
+      }
+    }
+  },
+  "chroma_factor": {
+    "bilateral": 2.0,
+    "gaussian": 8.0,
+    "nlm": 2.0,
+    "wavelet": 4.0,
+    "wiener_local": 2.0
+  }
+}

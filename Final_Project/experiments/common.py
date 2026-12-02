@@ -50,3 +50,24 @@ def save_figure(fig: plt.Figure, name: str) -> Path:
     plt.close(fig)
     print(f"  saved {path.relative_to(ROOT)}")
     return path
+
+
+def run_parallel(fn, jobs: list, workers: int | None = None) -> list:
+    """Run ``fn(job)`` for every job in worker processes; results keep the order of ``jobs``.
+
+    Each job is independent and seeds its own noise, so the results do not
+    depend on the number of workers.
+    """
+    import os
+    from concurrent.futures import ProcessPoolExecutor
+
+    workers = workers or min(8, os.cpu_count() or 1)
+    if workers <= 1 or len(jobs) <= 1:
+        return [fn(job) for job in jobs]
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(fn, jobs, chunksize=1))
+
+
+def noise_seed(image_index: int, level_index: int, offset: int = 0) -> int:
+    """Deterministic seed for one (image, noise level) pair."""
+    return SEED + 1000 * offset + 100 * level_index + image_index
