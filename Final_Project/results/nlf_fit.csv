@@ -1,0 +1,8 @@
+preset,method,image,a_true,b_true,a_fit,b_fit,a_rel_error,b_rel_error
+ISO800,clean/noisy pairs (linear),ramp,0.001,4e-06,0.000999633,3.47734e-06,-0.000366926,-0.130665
+ISO3200,clean/noisy pairs (linear),ramp,0.004,6.4e-05,0.00397917,7.25633e-05,-0.00520711,0.133801
+ISO12800,clean/noisy pairs (linear),ramp,0.016,0.001024,0.0159695,0.0010578,-0.00190536,0.0330123
+ISO3200,"single image, flat patches",kodim01,0.004,6.4e-05,0.00762898,-0.000238789,0.907245,-4.73108
+ISO3200,"single image, flat patches",kodim02,0.004,6.4e-05,0.00356506,0.000126693,-0.108735,0.979576
+ISO3200,"single image, flat patches",kodim03,0.004,6.4e-05,0.00446399,4.50809e-05,0.115997,-0.29561
+ISO3200,"single image, flat patches",kodim04,0.004,6.4e-05,0.00411784,5.06154e-05,0.0294603,-0.209135

@@ -94,3 +94,53 @@ def test_chroma_noise_has_requested_sigmas(color_image):
 def test_noise_is_reproducible_with_seed(color_image, make):
     np.testing.assert_array_equal(make(color_image, 7), make(color_image, 7))
     assert not np.array_equal(make(color_image, 7), make(color_image, 8))
+
+
+# ---------------------------------------------------------------- single-image NLF, camera pipeline, data
+
+
+def test_nlf_from_flat_patches_on_flat_ramp():
+    from denoise.noise import estimate_nlf_patches
+
+    a, b = ISO_PRESETS["ISO3200"]
+    ramp = np.tile(np.linspace(0.05, 0.95, 512), (512, 1))
+    m, v, _ = estimate_nlf_patches(add_poisson_gaussian(ramp, a, b, seed=5))
+    np.testing.assert_allclose(v, a * m + b, rtol=0.15)
+
+
+def test_demosaic_preserves_constant_color():
+    from denoise.noise import _bayer_masks, demosaic_bilinear
+
+    color = np.array([0.2, 0.5, 0.7])
+    mosaic = (np.ones((32, 32, 3)) * color * _bayer_masks((32, 32))).sum(axis=-1)
+    np.testing.assert_allclose(demosaic_bilinear(mosaic), np.ones((32, 32, 3)) * color, atol=1e-12)
+
+
+def test_camera_pipeline_shapes_and_chroma_noise(color_image):
+    from denoise.noise import simulate_camera_pipeline
+
+    noisy, ref = simulate_camera_pipeline(color_image, *ISO_PRESETS["ISO3200"], seed=0, jpeg_quality=None)
+    assert noisy.shape == ref.shape == color_image.shape
+    resid = (rgb_to_ycbcr(noisy) - rgb_to_ycbcr(ref)).reshape(-1, 3).std(axis=0)
+    assert resid[1] > resid[0] and resid[2] > resid[0]  # color matrix amplifies chroma noise
+    again, _ = simulate_camera_pipeline(color_image, *ISO_PRESETS["ISO3200"], seed=0, jpeg_quality=None)
+    np.testing.assert_array_equal(noisy, again)
+
+
+def test_list_real_photos(tmp_path):
+    from PIL import Image
+
+    from denoise.datasets import list_real_photos, load_photo
+
+    img = Image.fromarray(np.full((8, 8, 3), 128, dtype=np.uint8))
+    img.save(tmp_path / "single.jpg")
+    (tmp_path / "scene").mkdir()
+    for i in range(3):
+        img.save(tmp_path / "scene" / f"f{i}.png")
+    (tmp_path / "notes.txt").write_text("ignored")
+    singles, bursts = list_real_photos(tmp_path)
+    assert [p.name for p in singles] == ["single.jpg"]
+    assert list(bursts) == ["scene"] and len(bursts["scene"]) == 3
+    loaded = load_photo(bursts["scene"][0])
+    assert loaded.shape == (8, 8, 3) and abs(loaded.mean() - 128 / 255) < 1e-9
+    assert list_real_photos(tmp_path / "missing") == ([], {})

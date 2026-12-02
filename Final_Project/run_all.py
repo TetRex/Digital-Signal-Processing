@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 EXPERIMENTS = [
     "00_convolution_theorem.py",
+    "01_noise_analysis.py",
 ]
 
 

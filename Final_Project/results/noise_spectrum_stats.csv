@@ -1,0 +1,5 @@
+source,n_tiles,noise_std,spectral_flatness,lag1_correlation
+AWGN σ=0.05 (RGB),8,0.0334208,0.938421,-0.00205189
+Poisson-Gaussian ISO3200 (linear),8,0.0187693,0.935621,-0.000426644
+"Camera pipeline ISO3200, no JPEG",8,0.0269925,0.65415,0.38233
+"Camera pipeline ISO3200, JPEG q90",8,0.0287379,0.765169,0.307205

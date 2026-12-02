@@ -1,0 +1,41 @@
+source,image,sigma_Y,sigma_Cb,sigma_Cr,estimate
+AWGN σ=0.05 per RGB channel,kodim01,0.0334751,0.0312071,0.0329659,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim01,0.0201065,0.0600414,0.0601393,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim01,0.0170098,0.0253558,0.0254243,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim01,0.0281182,0.0414929,0.0428189,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim01,0.0556684,0.08023,0.0883059,true residual std
+AWGN σ=0.05 per RGB channel,kodim02,0.0332715,0.0311087,0.032754,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim02,0.0199039,0.0598347,0.0598983,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim02,0.0174058,0.0291711,0.0210462,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim02,0.035809,0.0508929,0.0425873,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim02,0.065326,0.0865736,0.0838306,true residual std
+AWGN σ=0.05 per RGB channel,kodim03,0.0334819,0.0311357,0.0329275,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim03,0.0201103,0.0599989,0.059795,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim03,0.0146344,0.0259648,0.020575,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim03,0.0297929,0.0460406,0.0422414,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim03,0.0603991,0.0862135,0.0886837,true residual std
+AWGN σ=0.05 per RGB channel,kodim04,0.0334213,0.0311944,0.0329209,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim04,0.0200925,0.0600107,0.0597046,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim04,0.0119018,0.0178457,0.0181192,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim04,0.0241004,0.0374546,0.0375295,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim04,0.0578785,0.085794,0.0883319,true residual std
+AWGN σ=0.05 per RGB channel,kodim05,0.0335348,0.0311603,0.0327792,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim05,0.0199948,0.0600917,0.0599286,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim05,0.0188799,0.0262709,0.0270618,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim05,0.0313552,0.0437576,0.0461229,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim05,0.0611875,0.0823162,0.0921261,true residual std
+AWGN σ=0.05 per RGB channel,kodim06,0.0334495,0.0312831,0.0328745,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim06,0.0199887,0.0601146,0.060178,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim06,0.015967,0.0252721,0.0261003,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim06,0.0256976,0.0413286,0.0429159,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim06,0.0536608,0.0824926,0.0889276,true residual std
+AWGN σ=0.05 per RGB channel,kodim07,0.0333846,0.0312153,0.0328675,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim07,0.0200142,0.0599474,0.0601976,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim07,0.0135248,0.0211896,0.0221386,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim07,0.025261,0.0389179,0.0427753,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim07,0.0558489,0.083077,0.0905007,true residual std
+AWGN σ=0.05 per RGB channel,kodim08,0.0333471,0.03108,0.0326575,true residual std
+"Chroma model σY=0.02, σC=0.06",kodim08,0.0198984,0.0597746,0.0599783,true residual std
+Camera pipeline ISO800 + JPEG q90,kodim08,0.0166519,0.0227948,0.025029,true residual std
+Camera pipeline ISO3200 + JPEG q90,kodim08,0.0279991,0.0390591,0.0439609,true residual std
+Camera pipeline ISO12800 + JPEG q90,kodim08,0.0555279,0.0783881,0.087148,true residual std
