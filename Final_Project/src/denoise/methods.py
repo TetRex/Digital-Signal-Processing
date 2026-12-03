@@ -83,8 +83,12 @@ def denoise_ycbcr(
     method: Method,
     tuned: dict[str, dict[str, Any]],
     chroma_factor: float = 1.0,
+    sigmas: list[float] | np.ndarray | None = None,
 ) -> np.ndarray:
     """Denoise Y, Cb and Cr separately, each with its own estimated noise sigma.
+
+    ``sigmas`` (Y, Cb, Cr) replaces the MAD estimates, e.g. with another
+    estimator or with the true noise level ("oracle").
 
     For Cb and Cr the estimated sigma is multiplied by ``chroma_factor``
     before it is used, both to look up the tuned parameters and as the noise
@@ -94,7 +98,8 @@ def denoise_ycbcr(
     ycc = rgb_to_ycbcr(img)
     out = np.empty_like(ycc)
     for c in range(3):
-        s = float(estimate_sigma_mad(ycc[..., c])) * (chroma_factor if c > 0 else 1.0)
+        s0 = float(estimate_sigma_mad(ycc[..., c])) if sigmas is None else float(sigmas[c])
+        s = s0 * (chroma_factor if c > 0 else 1.0)
         params = lookup_params(tuned, s)
         if method.uses_sigma:
             params["noise_sigma"] = s

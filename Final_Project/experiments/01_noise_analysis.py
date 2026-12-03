@@ -3,15 +3,19 @@
 A. MAD sigma estimate vs true sigma (AWGN on the validation images).
 B. Noise power spectrum (2D and radial profile) and spectral flatness:
    AWGN, Poisson-Gaussian, the simulated camera pipeline (demosaicing,
-   color matrix, gamma, JPEG) and, if present, real bursts from data/real/.
+   color matrix, gamma, JPEG) and real photos from data/real/ (noisy frame
+   minus its pseudo ground truth: a supplied reference or a burst average).
 C. Noise variance vs brightness with an ``a * I + b`` fit: from clean/noisy
    pairs (linear domain), after sRGB gamma encoding, and from single noisy
    images (flat patches, no reference).
 D. Noise standard deviation in Y vs Cb/Cr for the different noise sources.
+E. Real photos: no-reference sigma estimators (MAD, flat patches) vs the true
+   noise level, and noise variance vs brightness per ISO.
 
 Outputs in results/: mad_check.{csv,png}, noise_spectrum_2d.png,
 noise_spectrum_radial.png, noise_spectrum_stats.csv, noise_vs_brightness.png,
-nlf_fit.csv, luma_chroma_sigma.{csv,png}
+nlf_fit.csv, luma_chroma_sigma.{csv,png}, real_noise_stats.csv,
+real_noise_estimators.png, real_noise_vs_brightness.png
 """
 
 from __future__ import annotations
@@ -23,13 +27,14 @@ import numpy as np
 import pandas as pd
 
 from denoise.colorspace import linear_to_srgb, rgb_to_gray, rgb_to_ycbcr, srgb_to_linear
-from denoise.datasets import center_crop, list_real_photos, load_clean_images, load_photo
+from denoise.datasets import center_crop, list_real_photos, load_clean_images, load_photo, parse_polyu_name, pseudo_ground_truth
 from denoise.noise import (
     ISO_PRESETS,
     add_awgn,
     add_chroma_noise,
     add_poisson_gaussian,
     estimate_nlf_patches,
+    estimate_sigma_flat,
     estimate_sigma_mad,
     fit_noise_level_function,
     noise_level_curve,
@@ -118,7 +123,25 @@ def part_a_mad_check(images: dict[str, np.ndarray]) -> None:
 # ---------------------------------------------------------------- B
 
 
-def part_b_spectra(images: dict[str, np.ndarray]) -> None:
+def load_real_pairs(limit: int | None = None) -> list[dict]:
+    """Real noisy frames with their pseudo ground truth (supplied reference or leave-one-out burst mean)."""
+    _, scenes = list_real_photos(REAL_DIR)
+    pairs = []
+    for scene, sc in list(scenes.items())[:limit]:
+        if sc["reference"] is not None:
+            noisy, ref, kind = load_photo(sc["frames"][0]), load_photo(sc["reference"]), "reference"
+        else:
+            frames = [load_photo(p) for p in sc["frames"]]
+            noisy, ref, kind = frames[0], pseudo_ground_truth(frames, 0), f"burst N={len(frames)}"
+        if noisy.shape != ref.shape:
+            print(f"  skipping {scene}: frame and reference sizes differ")
+            continue
+        info = parse_polyu_name(scene.removeprefix("polyu_")) if scene.startswith("polyu_") else {"camera": "?", "iso": None}
+        pairs.append({"scene": scene, "noisy": noisy, "ref": ref, "kind": kind, **info})
+    return pairs
+
+
+def part_b_spectra(images: dict[str, np.ndarray], pairs: list[dict]) -> None:
     print("B. Noise power spectra")
     a, b = ISO_PRESETS["ISO3200"]
     sources: dict[str, list[np.ndarray]] = {
@@ -139,17 +162,14 @@ def part_b_spectra(images: dict[str, np.ndarray]) -> None:
         noisy, ref = simulate_camera_pipeline(img, a, b, seed=SEED + i, jpeg_quality=90)
         sources[keys[3]].append(rgb_to_gray(noisy) - rgb_to_gray(ref))
 
-    _, bursts = list_real_photos(REAL_DIR)
-    for scene, frames in bursts.items():
-        stack = np.stack([rgb_to_gray(load_photo(p)) for p in frames])
-        n = stack.shape[0]
-        # frame - burst mean has variance (N-1)/N sigma^2; rescale to sigma^2
-        resid = (stack[0] - stack.mean(axis=0)) * np.sqrt(n / (n - 1))
-        resid = center_crop(resid, 4 * TILE)
-        sources[f"Real burst '{scene}' (N={n})"] = tiles(resid)
-        print(f"  real burst {scene}: {n} frames")
-    if not bursts:
-        print("  no bursts in data/real/<scene>/: real-noise spectrum skipped")
+    if pairs:
+        real_tiles = []
+        for pr in pairs:
+            real_tiles += tiles(center_crop(rgb_to_gray(pr["noisy"]) - rgb_to_gray(pr["ref"]), 4 * TILE))
+        sources[f"Real photos (noisy − reference, {len(pairs)} images)"] = real_tiles
+        print(f"  real photos: {len(pairs)} noisy/reference pairs, {len(real_tiles)} tiles")
+    else:
+        print("  no scenes with a reference or burst in data/real/: real-noise spectrum skipped")
 
     rows, psds = [], {}
     for name, res in sources.items():
@@ -270,7 +290,7 @@ def part_c_brightness(images: dict[str, np.ndarray]) -> None:
 # ---------------------------------------------------------------- D
 
 
-def part_d_luma_chroma(images: dict[str, np.ndarray]) -> None:
+def part_d_luma_chroma(images: dict[str, np.ndarray], pairs: list[dict]) -> None:
     print("D. Noise sigma in Y vs Cb/Cr")
     rows = []
 
@@ -287,14 +307,14 @@ def part_d_luma_chroma(images: dict[str, np.ndarray]) -> None:
             noisy, ref = simulate_camera_pipeline(img, a, b, seed=SEED + i, jpeg_quality=90)
             add(f"Camera pipeline {iso} + JPEG q90", name, noisy, ref)
 
-    singles, bursts = list_real_photos(REAL_DIR)
-    real = list(singles) + [frames[0] for frames in bursts.values()]
-    for p in real:
-        img = center_crop(load_photo(p), 1024)
-        s = estimate_sigma_mad(rgb_to_ycbcr(img))
-        rows.append({"source": "Real photos (MAD estimate)", "image": p.name, "sigma_Y": s[0], "sigma_Cb": s[1],
-                     "sigma_Cr": s[2], "estimate": "MAD (no reference)"})
-    if not real:
+    for pr in pairs:
+        add("Real photos (noisy − reference)", pr["scene"], pr["noisy"], pr["ref"])
+    singles, _ = list_real_photos(REAL_DIR)
+    for p in singles:  # no reference: only the no-reference estimate is possible
+        s = estimate_sigma_flat(rgb_to_ycbcr(center_crop(load_photo(p), 1024)))
+        rows.append({"source": "Single real photos (flat-patch estimate)", "image": p.name, "sigma_Y": s[0],
+                     "sigma_Cb": s[1], "sigma_Cr": s[2], "estimate": "flat patches (no reference)"})
+    if not pairs and not singles:
         print("  no photos in data/real/: real Y/CbCr comparison skipped")
 
     df = pd.DataFrame(rows)
@@ -310,12 +330,76 @@ def part_d_luma_chroma(images: dict[str, np.ndarray]) -> None:
     ax.set_xticks(x)
     ax.set_xticklabels(summary.index, rotation=15, ha="right", fontsize=8)
     ax.set_ylabel("Noise standard deviation (0..1 scale)")
-    ax.set_title("Luma vs chroma noise (mean over validation images)")
+    ax.set_title("Luma vs chroma noise (mean over images)")
     ax.set_xlim(-0.6, len(summary) - 0.4)
     ax.set_ylim(0, 1.15 * summary[["sigma_Y", "sigma_Cb", "sigma_Cr"]].values.max())
     ax.grid(True, axis="y", alpha=0.4)
     ax.legend()
     save_figure(fig, "luma_chroma_sigma.png")
+
+
+# ---------------------------------------------------------------- E
+
+
+def part_e_real(pairs: list[dict]) -> None:
+    print("E. Real photos: sigma estimators and noise vs brightness")
+    if not pairs:
+        print("  no real photos with a reference: skipped")
+        return
+    rows = []
+    for pr in pairs:
+        ny, ry = rgb_to_ycbcr(pr["noisy"]), rgb_to_ycbcr(pr["ref"])
+        true = (ny - ry).reshape(-1, 3).std(axis=0)
+        mad, flat = estimate_sigma_mad(ny), estimate_sigma_flat(ny)
+        row = {"scene": pr["scene"], "camera": pr["camera"], "iso": pr["iso"], "reference": pr["kind"]}
+        for c, ch in enumerate(["Y", "Cb", "Cr"]):
+            row.update({f"true_{ch}": true[c], f"mad_{ch}": mad[c], f"flat_{ch}": flat[c]})
+        rows.append(row)
+    df = pd.DataFrame(rows)
+    save_table(df, "real_noise_stats.csv")
+    for ch in ["Y", "Cb", "Cr"]:
+        print(f"  {ch}: true sigma {df[f'true_{ch}'].mean():.4f} (range {df[f'true_{ch}'].min():.4f}-"
+              f"{df[f'true_{ch}'].max():.4f}); estimate/true: MAD {np.median(df[f'mad_{ch}'] / df[f'true_{ch}']):.2f}, "
+              f"flat patches {np.median(df[f'flat_{ch}'] / df[f'true_{ch}']):.2f} (medians)")
+
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), layout="constrained")
+    isos = sorted(i for i in df.iso.dropna().unique())
+    for ax, ch in zip(axes, ["Y", "Cb"]):
+        for j, (est, marker) in enumerate([("mad", "o"), ("flat", "s")]):
+            ax.scatter(df[f"true_{ch}"], df[f"{est}_{ch}"], marker=marker, s=18, color=COLORS[j], alpha=0.7,
+                       label={"mad": "MAD of finest HH subband", "flat": "flat patches (plane fit)"}[est])
+        lim = 1.1 * df[f"true_{ch}"].max()
+        ax.plot([0, lim], [0, lim], "k-", lw=1, label="estimate = true")
+        ax.set_xlim(0, lim)
+        ax.set_ylim(0, lim)
+        ax.set_xlabel(f"True noise σ in {ch} (std of noisy − reference)")
+        ax.set_ylabel(f"No-reference estimate of σ in {ch}")
+        ax.set_title(f"Real photos, {ch} channel ({len(df)} images)")
+        ax.grid(True, alpha=0.4)
+        ax.legend(fontsize=8)
+    save_figure(fig, "real_noise_estimators.png")
+
+    # Noise variance vs brightness (sRGB-encoded in-camera JPEG domain), grouped by ISO
+    fig, ax = plt.subplots(figsize=(7, 4.6))
+    groups = [("ISO ≤ 1800", lambda i: i <= 1800), ("ISO 3200", lambda i: i == 3200),
+              ("ISO 4000-5000", lambda i: 4000 <= i <= 5000), ("ISO 6400", lambda i: i == 6400),
+              ("ISO 12800", lambda i: i == 12800)]
+    for j, (label, sel) in enumerate(groups):
+        prs = [pr for pr in pairs if pr["iso"] is not None and sel(pr["iso"])]
+        if not prs:
+            continue
+        clean = np.concatenate([rgb_to_gray(pr["ref"]).ravel() for pr in prs])
+        noisy = np.concatenate([rgb_to_gray(pr["noisy"]).ravel() for pr in prs])
+        c, v, _ = noise_level_curve(clean, noisy, n_bins=16, min_count=2000)
+        ax.plot(c, v, "o-", ms=4, color=COLORS[j], label=f"{label} ({len(prs)} images)")
+    ax.set_xlabel("Reference intensity (luma, sRGB-encoded JPEG, 0..1)")
+    ax.set_ylabel("Variance of noisy − reference (luma)")
+    ax.set_title("Real in-camera JPEGs: noise variance vs brightness")
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, None)
+    ax.grid(True, alpha=0.4)
+    ax.legend(fontsize=8)
+    save_figure(fig, "real_noise_vs_brightness.png")
 
 
 def main() -> None:
@@ -325,10 +409,12 @@ def main() -> None:
     print(f"  clean images: {source}, {len(validation)} validation images")
     if args.quick:
         validation = dict(list(validation.items())[:3])
+    pairs = load_real_pairs(limit=12 if args.quick else None)
     part_a_mad_check(validation)
-    part_b_spectra(validation)
+    part_b_spectra(validation, pairs)
     part_c_brightness(validation)
-    part_d_luma_chroma(validation)
+    part_d_luma_chroma(validation, pairs)
+    part_e_real(pairs)
 
 
 if __name__ == "__main__":

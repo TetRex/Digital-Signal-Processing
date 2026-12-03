@@ -98,12 +98,24 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".tif", ".tiff"}
 RAW_EXTS = {".dng", ".cr2", ".cr3", ".nef", ".arw", ".orf", ".rw2", ".raf"}
 
 
-def list_real_photos(real_dir: Path) -> tuple[list[Path], dict[str, list[Path]]]:
-    """Return ``(single_photos, bursts)``.
+def is_reference_file(path: Path) -> bool:
+    """A precomputed pseudo ground truth: ``reference.*``, ``mean.*`` or ``*_mean.*``."""
+    stem = path.stem.lower()
+    return stem in ("reference", "mean") or stem.endswith("_mean")
 
-    Files directly in ``real_dir`` are single photos. Every subfolder
-    ``real_dir/<scene>/`` with at least two images is a burst of one static
-    scene. RAW files are listed only if ``rawpy`` is installed.
+
+def list_real_photos(real_dir: Path) -> tuple[list[Path], dict[str, dict]]:
+    """Return ``(single_photos, scenes)``.
+
+    * Image files directly in ``real_dir`` are single photos (no reference).
+    * A subfolder ``real_dir/<scene>/`` is a scene of one static subject:
+      ``scenes[name] = {"frames": [...], "reference": Path | None}``.
+      If it contains a reference file (see :func:`is_reference_file`, e.g. the
+      average of many shots supplied with a dataset), every frame is compared
+      with it. Without a reference, a scene needs at least two frames (a
+      burst); the pseudo ground truth is then the mean of the other frames.
+
+    RAW files are listed only if ``rawpy`` is installed.
     """
     try:
         import rawpy  # noqa: F401
@@ -114,12 +126,85 @@ def list_real_photos(real_dir: Path) -> tuple[list[Path], dict[str, list[Path]]]
     if not real_dir.is_dir():
         return [], {}
     singles = sorted(p for p in real_dir.iterdir() if p.is_file() and p.suffix.lower() in exts)
-    bursts = {}
+    scenes = {}
     for sub in sorted(p for p in real_dir.iterdir() if p.is_dir()):
-        frames = sorted(p for p in sub.iterdir() if p.is_file() and p.suffix.lower() in exts)
-        if len(frames) >= 2:
-            bursts[sub.name] = frames
-    return singles, bursts
+        files = sorted(p for p in sub.iterdir() if p.is_file() and p.suffix.lower() in exts)
+        refs = [p for p in files if is_reference_file(p)]
+        frames = [p for p in files if not is_reference_file(p)]
+        if refs and frames:
+            scenes[sub.name] = {"frames": frames, "reference": refs[0]}
+        elif len(frames) >= 2:
+            scenes[sub.name] = {"frames": frames, "reference": None}
+    return singles, scenes
+
+
+def pseudo_ground_truth(frames: list[np.ndarray], index: int) -> np.ndarray:
+    """Leave-one-out burst average: the mean of all frames except ``frames[index]``.
+
+    Averaging N - 1 independent noisy frames reduces the noise standard
+    deviation by sqrt(N - 1); leaving the evaluated frame out keeps its noise
+    out of the reference (otherwise the reference would be correlated with it).
+    """
+    if len(frames) < 2:
+        raise ValueError("a burst needs at least two frames")
+    others = [f for i, f in enumerate(frames) if i != index]
+    return np.mean(others, axis=0)
+
+
+# PolyU real-world noisy images (Xu et al., 2018): 100 crops of 512x512 from
+# 40 scenes, 5 cameras, ISO 800-12800. "*_real.JPG" is one in-camera JPEG,
+# "*_mean.JPG" the average of many shots of the same static scene.
+POLYU_LISTING = "https://api.github.com/repos/csjunxu/PolyU-Real-World-Noisy-Images-Dataset/contents/CroppedImages"
+POLYU_RAW = "https://raw.githubusercontent.com/csjunxu/PolyU-Real-World-Noisy-Images-Dataset/master/CroppedImages/"
+POLYU_NOTE = """PolyU Real-World Noisy Images Dataset, CroppedImages (downloaded by src/denoise/datasets.py).
+Source: https://github.com/csjunxu/PolyU-Real-World-Noisy-Images-Dataset
+Citation: Jun Xu, Hui Li, Zhetong Liang, David Zhang, Lei Zhang.
+  Real-world Noisy Image Denoising: A New Benchmark. arXiv:1804.02603, 2018.
+License: Copyright (c) 2018, The Hong Kong Polytechnic University. Non-commercial use only
+  (teaching, academic research). These files are not part of the project repository.
+"""
+
+
+def parse_polyu_name(stem: str) -> dict:
+    """``Canon5D2_5_160_3200_chair_11`` -> camera, f-number, shutter 1/x s, ISO, scene, crop index."""
+    parts = stem.split("_")
+    info = {"camera": parts[0], "iso": None, "subject": None}
+    if len(parts) >= 6 and parts[3].isdigit():
+        info.update(aperture=parts[1], shutter=f"1/{parts[2]}", iso=int(parts[3]), subject="_".join(parts[4:-1]))
+    return info
+
+
+def download_polyu(real_dir: Path, timeout: float = 30.0) -> int:
+    """Download the PolyU cropped pairs into ``real_dir/polyu_<name>/``; return the number of complete scenes."""
+    import json
+    from concurrent.futures import ThreadPoolExecutor
+
+    real_dir.mkdir(parents=True, exist_ok=True)
+    with urllib.request.urlopen(POLYU_LISTING, timeout=timeout) as resp:
+        names = [e["name"] for e in json.loads(resp.read()) if e["name"].lower().endswith(".jpg")]
+
+    def fetch(name: str) -> bool:
+        stem = name.rsplit("_", 1)[0]
+        path = real_dir / f"polyu_{stem}" / name
+        if path.exists():
+            return True
+        path.parent.mkdir(exist_ok=True)
+        try:
+            with urllib.request.urlopen(POLYU_RAW + name, timeout=timeout) as r:
+                payload = r.read()
+        except OSError as err:
+            print(f"  could not download {name}: {err}")
+            return False
+        tmp = path.with_suffix(".part")
+        tmp.write_bytes(payload)
+        tmp.rename(path)
+        return True
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        list(pool.map(fetch, names))
+    (real_dir / "POLYU_SOURCE.txt").write_text(POLYU_NOTE)
+    _, scenes = list_real_photos(real_dir)
+    return sum(1 for k, v in scenes.items() if k.startswith("polyu_") and v["reference"] is not None)
 
 
 def load_photo(path: Path) -> np.ndarray:

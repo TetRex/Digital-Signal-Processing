@@ -130,17 +130,62 @@ def test_camera_pipeline_shapes_and_chroma_noise(color_image):
 def test_list_real_photos(tmp_path):
     from PIL import Image
 
-    from denoise.datasets import list_real_photos, load_photo
+    from denoise.datasets import list_real_photos, load_photo, pseudo_ground_truth
 
     img = Image.fromarray(np.full((8, 8, 3), 128, dtype=np.uint8))
     img.save(tmp_path / "single.jpg")
-    (tmp_path / "scene").mkdir()
+    (tmp_path / "burst").mkdir()
     for i in range(3):
-        img.save(tmp_path / "scene" / f"f{i}.png")
+        img.save(tmp_path / "burst" / f"f{i}.png")
+    (tmp_path / "pair").mkdir()
+    img.save(tmp_path / "pair" / "shot_real.jpg")
+    img.save(tmp_path / "pair" / "shot_mean.jpg")
+    (tmp_path / "lonely").mkdir()
+    img.save(tmp_path / "lonely" / "one.jpg")  # one frame, no reference: not a scene
     (tmp_path / "notes.txt").write_text("ignored")
-    singles, bursts = list_real_photos(tmp_path)
+    singles, scenes = list_real_photos(tmp_path)
     assert [p.name for p in singles] == ["single.jpg"]
-    assert list(bursts) == ["scene"] and len(bursts["scene"]) == 3
-    loaded = load_photo(bursts["scene"][0])
+    assert sorted(scenes) == ["burst", "pair"]
+    assert len(scenes["burst"]["frames"]) == 3 and scenes["burst"]["reference"] is None
+    assert [p.name for p in scenes["pair"]["frames"]] == ["shot_real.jpg"]
+    assert scenes["pair"]["reference"].name == "shot_mean.jpg"
+    loaded = load_photo(scenes["burst"]["frames"][0])
     assert loaded.shape == (8, 8, 3) and abs(loaded.mean() - 128 / 255) < 1e-9
     assert list_real_photos(tmp_path / "missing") == ([], {})
+
+
+def test_leave_one_out_pseudo_ground_truth():
+    from denoise.datasets import pseudo_ground_truth
+
+    rng = np.random.default_rng(0)
+    clean = np.full((64, 64), 0.5)
+    frames = [clean + rng.normal(0, 0.1, clean.shape) for _ in range(17)]
+    ref = pseudo_ground_truth(frames, 0)
+    np.testing.assert_allclose(ref, np.mean(frames[1:], axis=0))
+    # noise of the average of N - 1 = 16 frames: 0.1 / 4
+    assert (ref - clean).std() == pytest.approx(0.1 / 4, rel=0.05)
+    assert abs(np.corrcoef((ref - clean).ravel(), (frames[0] - clean).ravel())[0, 1]) < 0.05
+
+
+def test_parse_polyu_name():
+    from denoise.datasets import parse_polyu_name
+
+    info = parse_polyu_name("Canon5D2_5_160_3200_chair_11")
+    assert info["camera"] == "Canon5D2" and info["iso"] == 3200 and info["subject"] == "chair"
+
+
+@pytest.mark.parametrize("sigma", [0.02, 0.05, 0.1])
+def test_flat_patch_sigma_estimate_on_white_noise(color_image, sigma):
+    from denoise.noise import estimate_sigma_flat
+
+    est = estimate_sigma_flat(add_awgn(color_image, sigma, seed=0))
+    np.testing.assert_allclose(est, sigma, rtol=0.15)
+
+
+def test_flat_patch_estimate_sees_correlated_noise_better_than_mad(color_image):
+    from denoise.noise import estimate_sigma_flat, simulate_camera_pipeline
+
+    noisy, ref = simulate_camera_pipeline(color_image, *ISO_PRESETS["ISO3200"], seed=0, jpeg_quality=None)
+    true = (noisy - ref).reshape(-1, 3).std(axis=0)
+    flat, mad = estimate_sigma_flat(noisy), estimate_sigma_mad(noisy)
+    assert np.all(np.abs(flat / true - 1) < np.abs(mad / true - 1))

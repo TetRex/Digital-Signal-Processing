@@ -313,3 +313,29 @@ def simulate_camera_pipeline(
     if jpeg_quality is not None:
         noisy = jpeg_round_trip(noisy, jpeg_quality)
     return noisy, reference
+
+
+def estimate_sigma_flat(img: np.ndarray, patch: int = 16, fraction: float = 0.2) -> float | np.ndarray:
+    """No-reference noise sigma from the flattest patches, robust to spatially correlated noise.
+
+    Each non-overlapping ``patch x patch`` tile is fitted with a plane
+    (least squares); the residual standard deviation (3 degrees of freedom
+    removed) measures the noise in the tile at *all* spatial frequencies
+    except the lowest. The estimate is the median over the ``fraction`` of
+    tiles with the smallest residual (the flattest ones). Unlike the MAD of
+    the finest HH subband, it does not assume white noise, so it is less
+    biased on demosaiced / JPEG noise, whose power sits at low frequencies.
+    It underestimates when the image has almost no flat area, and it cannot
+    see noise that the camera has already removed from flat regions.
+    For an RGB image the estimate is returned per channel.
+    """
+    if img.ndim == 3:
+        return np.array([estimate_sigma_flat(img[..., c], patch, fraction) for c in range(img.shape[2])])
+    h, w = (img.shape[0] // patch) * patch, (img.shape[1] // patch) * patch
+    tiles = img[:h, :w].reshape(h // patch, patch, w // patch, patch).swapaxes(1, 2).reshape(-1, patch * patch)
+    yy, xx = np.mgrid[0:patch, 0:patch]
+    design = np.stack([np.ones(patch * patch), yy.ravel(), xx.ravel()], axis=1)
+    coef, *_ = np.linalg.lstsq(design, tiles.T, rcond=None)
+    resid_sd = (tiles - (design @ coef).T).std(axis=1, ddof=3)
+    flat = resid_sd[resid_sd <= np.quantile(resid_sd, fraction)]
+    return float(np.median(flat))

@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 EXPERIMENTS = [
+    "download_real_photos.py",  # public real high-ISO photos (PolyU) into data/real/; skipped without network
     "00_convolution_theorem.py",
     "01_noise_analysis.py",
     "03_param_tuning.py",  # before 02: 02 evaluates the parameters tuned here on the test set
