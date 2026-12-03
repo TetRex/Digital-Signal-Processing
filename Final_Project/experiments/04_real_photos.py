@@ -3,7 +3,7 @@
 Input (see README): image files directly in data/real/ are single photos
 without a reference; a subfolder data/real/<scene>/ is a static scene with a
 supplied reference (``reference.*``, ``mean.*`` or ``*_mean.*``, e.g. the PolyU
-pairs downloaded by download_real_photos.py) or a burst of frames, whose
+pairs downloaded by run_all.py) or a burst of frames, whose
 leave-one-out average is the pseudo ground truth. If the folder is empty the
 script stops with a message and exit code 0, so run_all.py continues.
 
@@ -345,7 +345,7 @@ def main() -> None:
     singles, scenes = list_real_photos(REAL_DIR)
     if not singles and not scenes:
         print("  data/real/ contains no photos. Put JPG/PNG files (or RAW with rawpy) into data/real/, or a burst of\n"
-              "  one static scene into data/real/<scene>/, or run experiments/download_real_photos.py. Skipping.")
+              "  one static scene into data/real/<scene>/, or run run_all.py to download real photos. Skipping.")
         return
     tuned = load_tuned(RESULTS / "tuned_params.json")
     items = load_items(limit=8 if args.quick else None)
