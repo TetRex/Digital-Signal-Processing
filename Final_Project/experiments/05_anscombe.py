@@ -76,7 +76,10 @@ def job(args: tuple) -> list[dict]:
         disp_out = linear_to_srgb(np.clip(out / exposure, 0, 1))
         return {"psnr_linear": psnr(clean, out), "psnr_srgb": psnr(disp_ref, disp_out), "ssim_srgb": ssim(disp_ref, disp_out)}
 
-    rows = [{"image": name, "condition": cond, "method": "noisy", "variant": "none", **scores(noisy)}]
+    a_ratio = float(np.mean([e[0] for e in est]) / a)
+    b_ratio = float(np.mean([e[1] for e in est]) / b)
+    rows = [{"image": name, "condition": cond, "method": "noisy", "variant": "none", "a_est_over_a": a_ratio,
+             "b_est_over_b": b_ratio, **scores(noisy)}]
     for mname in METHOD_NAMES:
         den = make_denoiser(mname, tuned)
         s_naive = float(np.mean(estimate_sigma_mad(noisy)))
@@ -146,6 +149,9 @@ def main() -> None:
             for ci, (iso, ex) in enumerate(CONDITIONS)]
     df = pd.DataFrame([r for rows in run_parallel(job, jobs) for r in rows])
     save_table(df, "anscombe_benchmark.csv")
+    ab = df[df.method == "noisy"].groupby("condition", sort=False)[["a_est_over_a", "b_est_over_b"]]
+    print("  blind (a, b) estimate / true (mean over channels; median, min, max over images):")
+    print(ab.agg(["median", "min", "max"]).round(2).to_string())
     summ = df.groupby(["condition", "method", "variant"], sort=False)[["psnr_linear", "psnr_srgb", "ssim_srgb"]] \
              .agg(["mean", "std"]).reset_index()
     summ.columns = ["_".join(c).rstrip("_") for c in summ.columns]

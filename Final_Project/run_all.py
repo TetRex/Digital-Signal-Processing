@@ -22,6 +22,7 @@ EXPERIMENTS = [
     "02_benchmark_synthetic.py",
     "04_real_photos.py",
     "05_anscombe.py",
+    "collect_report_figures.py",
 ]
 
 

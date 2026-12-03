@@ -299,6 +299,7 @@ def part_d_luma_chroma(images: dict[str, np.ndarray], pairs: list[dict]) -> None
         rows.append({"source": source, "image": name, "sigma_Y": r[0], "sigma_Cb": r[1], "sigma_Cr": r[2],
                      "estimate": "true residual std"})
 
+    est_rows = []  # no-reference estimators vs the true sigma on the simulated pipeline
     for i, (name, img) in enumerate(images.items()):
         add("AWGN σ=0.05 per RGB channel", name, add_awgn(img, 0.05, seed=SEED + i), img)
         add("Chroma model σY=0.02, σC=0.06", name, add_chroma_noise(img, 0.02, 0.06, seed=SEED + i), img)
@@ -306,6 +307,16 @@ def part_d_luma_chroma(images: dict[str, np.ndarray], pairs: list[dict]) -> None
             a, b = ISO_PRESETS[iso]
             noisy, ref = simulate_camera_pipeline(img, a, b, seed=SEED + i, jpeg_quality=90)
             add(f"Camera pipeline {iso} + JPEG q90", name, noisy, ref)
+            ny = rgb_to_ycbcr(noisy)
+            true = (ny - rgb_to_ycbcr(ref)).reshape(-1, 3).std(axis=0)
+            mad, flat = estimate_sigma_mad(ny), estimate_sigma_flat(ny)
+            for c, ch in enumerate(["Y", "Cb", "Cr"]):
+                est_rows.append({"condition": iso, "image": name, "channel": ch, "true_sigma": true[c],
+                                 "mad_over_true": mad[c] / true[c], "flat_over_true": flat[c] / true[c]})
+    est = pd.DataFrame(est_rows)
+    save_table(est, "pipeline_estimators.csv")
+    print("  simulated pipeline, median estimate / true sigma:")
+    print(est.groupby(["condition", "channel"])[["mad_over_true", "flat_over_true"]].median().round(2).to_string())
 
     for pr in pairs:
         add("Real photos (noisy − reference)", pr["scene"], pr["noisy"], pr["ref"])
