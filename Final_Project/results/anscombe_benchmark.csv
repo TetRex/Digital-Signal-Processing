@@ -1,0 +1,1345 @@
+image,condition,method,variant,psnr_linear,psnr_srgb,ssim_srgb
+kodim09,ISO800,noisy,none,36.0183,35.4344,0.862437
+kodim09,ISO800,gaussian,naive,36.5365,35.9782,0.875762
+kodim09,ISO800,gaussian,GAT + algebraic,36.534,35.9762,0.875606
+kodim09,ISO800,gaussian,GAT + unbiased,36.5347,36.0046,0.8761
+kodim09,ISO800,gaussian,"GAT (est. a,b) + unbiased",36.5341,36.0023,0.876171
+kodim09,ISO800,wiener_local,naive,38.1144,37.7404,0.937782
+kodim09,ISO800,wiener_local,GAT + algebraic,38.5635,38.5072,0.940914
+kodim09,ISO800,wiener_local,GAT + unbiased,38.5661,38.5244,0.941038
+kodim09,ISO800,wiener_local,"GAT (est. a,b) + unbiased",38.5757,38.5577,0.941552
+kodim09,ISO800,wavelet,naive,37.8401,37.7081,0.926014
+kodim09,ISO800,wavelet,GAT + algebraic,38.0758,37.8923,0.921124
+kodim09,ISO800,wavelet,GAT + unbiased,38.0783,37.9173,0.921405
+kodim09,ISO800,wavelet,"GAT (est. a,b) + unbiased",38.023,37.9954,0.926417
+kodim09,ISO800,bilateral,naive,37.8567,38.2135,0.936834
+kodim09,ISO800,bilateral,GAT + algebraic,38.3539,38.2227,0.931456
+kodim09,ISO800,bilateral,GAT + unbiased,38.3557,38.2487,0.931686
+kodim09,ISO800,bilateral,"GAT (est. a,b) + unbiased",38.6188,38.4823,0.936375
+kodim09,ISO800,nlm,naive,37.4184,38.0474,0.935304
+kodim09,ISO800,nlm,GAT + algebraic,38.6607,38.9068,0.951818
+kodim09,ISO800,nlm,GAT + unbiased,38.6623,38.932,0.951861
+kodim09,ISO800,nlm,"GAT (est. a,b) + unbiased",38.9292,39.2268,0.953431
+kodim09,ISO3200,noisy,none,29.7815,28.5266,0.623994
+kodim09,ISO3200,gaussian,naive,30.3379,29.1201,0.64785
+kodim09,ISO3200,gaussian,GAT + algebraic,30.3384,29.0764,0.647112
+kodim09,ISO3200,gaussian,GAT + unbiased,30.3404,29.1921,0.64934
+kodim09,ISO3200,gaussian,"GAT (est. a,b) + unbiased",30.3405,29.1911,0.649323
+kodim09,ISO3200,wiener_local,naive,32.872,32.7351,0.837361
+kodim09,ISO3200,wiener_local,GAT + algebraic,34.0128,33.1415,0.846518
+kodim09,ISO3200,wiener_local,GAT + unbiased,34.0288,33.2422,0.848149
+kodim09,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",34.0198,33.2153,0.84725
+kodim09,ISO3200,wavelet,naive,33.0071,32.6984,0.821092
+kodim09,ISO3200,wavelet,GAT + algebraic,33.8237,33.0706,0.828763
+kodim09,ISO3200,wavelet,GAT + unbiased,33.8415,33.1963,0.830752
+kodim09,ISO3200,wavelet,"GAT (est. a,b) + unbiased",33.8349,33.1714,0.829693
+kodim09,ISO3200,bilateral,naive,32.2973,32.686,0.810798
+kodim09,ISO3200,bilateral,GAT + algebraic,33.3245,32.3003,0.796327
+kodim09,ISO3200,bilateral,GAT + unbiased,33.334,32.4265,0.798421
+kodim09,ISO3200,bilateral,"GAT (est. a,b) + unbiased",33.3225,32.4011,0.797643
+kodim09,ISO3200,nlm,naive,32.2465,33.3481,0.862748
+kodim09,ISO3200,nlm,GAT + algebraic,35.1474,34.8894,0.909287
+kodim09,ISO3200,nlm,GAT + unbiased,35.1656,34.9974,0.909966
+kodim09,ISO3200,nlm,"GAT (est. a,b) + unbiased",35.1415,34.9438,0.908579
+kodim09,ISO12800,noisy,none,23.0521,21.3082,0.330748
+kodim09,ISO12800,gaussian,naive,29.2668,27.3804,0.646607
+kodim09,ISO12800,gaussian,GAT + algebraic,26.64,24.4485,0.466747
+kodim09,ISO12800,gaussian,GAT + unbiased,26.6963,24.6949,0.470982
+kodim09,ISO12800,gaussian,"GAT (est. a,b) + unbiased",26.6985,24.6822,0.470684
+kodim09,ISO12800,wiener_local,naive,27.9874,27.7927,0.690501
+kodim09,ISO12800,wiener_local,GAT + algebraic,29.7091,27.6268,0.710958
+kodim09,ISO12800,wiener_local,GAT + unbiased,29.8186,27.9073,0.71691
+kodim09,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",29.6236,27.6847,0.701746
+kodim09,ISO12800,wavelet,naive,28.8917,28.0285,0.675843
+kodim09,ISO12800,wavelet,GAT + algebraic,29.6568,27.9404,0.704087
+kodim09,ISO12800,wavelet,GAT + unbiased,29.7459,28.2984,0.710825
+kodim09,ISO12800,wavelet,"GAT (est. a,b) + unbiased",29.732,28.1339,0.691475
+kodim09,ISO12800,bilateral,naive,28.962,28.4823,0.6824
+kodim09,ISO12800,bilateral,GAT + algebraic,29.911,27.8666,0.667281
+kodim09,ISO12800,bilateral,GAT + unbiased,30.0012,28.1027,0.673093
+kodim09,ISO12800,bilateral,"GAT (est. a,b) + unbiased",29.8888,27.9712,0.664239
+kodim09,ISO12800,nlm,naive,29.7254,30.2421,0.80607
+kodim09,ISO12800,nlm,GAT + algebraic,32.1653,30.7977,0.822975
+kodim09,ISO12800,nlm,GAT + unbiased,32.2935,31.1384,0.827778
+kodim09,ISO12800,nlm,"GAT (est. a,b) + unbiased",32.1692,30.919,0.817553
+kodim09,"ISO12800, exposure ×0.2",noisy,none,27.4053,12.6538,0.0940246
+kodim09,"ISO12800, exposure ×0.2",gaussian,naive,31.2077,15.6394,0.153583
+kodim09,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.0362,15.3142,0.147902
+kodim09,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,31.5867,15.6114,0.150917
+kodim09,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",31.6083,15.594,0.150693
+kodim09,"ISO12800, exposure ×0.2",wiener_local,naive,36.0973,20.8893,0.342516
+kodim09,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,35.971,19.3602,0.324217
+kodim09,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,36.8451,19.9554,0.335437
+kodim09,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.36,19.4793,0.310495
+kodim09,"ISO12800, exposure ×0.2",wavelet,naive,39.1519,23.1212,0.578847
+kodim09,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,38.2663,21.421,0.514522
+kodim09,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,39.0391,22.6314,0.537216
+kodim09,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",38.3443,21.6374,0.437383
+kodim09,"ISO12800, exposure ×0.2",bilateral,naive,35.6732,19.9706,0.283417
+kodim09,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.429,19.0645,0.268515
+kodim09,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.1046,19.4766,0.275909
+kodim09,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",35.8958,19.251,0.265283
+kodim09,"ISO12800, exposure ×0.2",nlm,naive,38.7007,23.5207,0.541273
+kodim09,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,38.5924,21.8937,0.469224
+kodim09,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,39.2502,22.5277,0.485653
+kodim09,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",39.0102,22.214,0.4495
+kodim10,ISO800,noisy,none,36.4365,35.8635,0.860016
+kodim10,ISO800,gaussian,naive,36.9896,36.4245,0.873933
+kodim10,ISO800,gaussian,GAT + algebraic,36.9897,36.4197,0.873882
+kodim10,ISO800,gaussian,GAT + unbiased,36.9891,36.4298,0.874026
+kodim10,ISO800,gaussian,"GAT (est. a,b) + unbiased",36.9881,36.4316,0.874073
+kodim10,ISO800,wiener_local,naive,39.6772,38.998,0.932975
+kodim10,ISO800,wiener_local,GAT + algebraic,39.7412,39.1224,0.933802
+kodim10,ISO800,wiener_local,GAT + unbiased,39.7448,39.1283,0.933827
+kodim10,ISO800,wiener_local,"GAT (est. a,b) + unbiased",39.8279,39.2137,0.934324
+kodim10,ISO800,wavelet,naive,39.333,38.3595,0.92917
+kodim10,ISO800,wavelet,GAT + algebraic,39.3294,38.769,0.926959
+kodim10,ISO800,wavelet,GAT + unbiased,39.3327,38.7745,0.927004
+kodim10,ISO800,wavelet,"GAT (est. a,b) + unbiased",39.3307,38.7733,0.930455
+kodim10,ISO800,bilateral,naive,39.4395,38.9859,0.931685
+kodim10,ISO800,bilateral,GAT + algebraic,39.348,38.7418,0.92715
+kodim10,ISO800,bilateral,GAT + unbiased,39.3496,38.7504,0.927205
+kodim10,ISO800,bilateral,"GAT (est. a,b) + unbiased",39.7295,39.1155,0.933481
+kodim10,ISO800,nlm,naive,39.9167,39.4264,0.938676
+kodim10,ISO800,nlm,GAT + algebraic,40.1291,39.4855,0.942211
+kodim10,ISO800,nlm,GAT + unbiased,40.1301,39.4933,0.942229
+kodim10,ISO800,nlm,"GAT (est. a,b) + unbiased",40.3986,39.7878,0.943275
+kodim10,ISO3200,noisy,none,30.1837,29.4571,0.608198
+kodim10,ISO3200,gaussian,naive,30.7474,30.0422,0.635629
+kodim10,ISO3200,gaussian,GAT + algebraic,30.7472,30.0244,0.635222
+kodim10,ISO3200,gaussian,GAT + unbiased,30.7453,30.0729,0.636409
+kodim10,ISO3200,gaussian,"GAT (est. a,b) + unbiased",31.5611,30.8489,0.68135
+kodim10,ISO3200,wiener_local,naive,35.2077,34.6906,0.846951
+kodim10,ISO3200,wiener_local,GAT + algebraic,35.5218,34.7155,0.848785
+kodim10,ISO3200,wiener_local,GAT + unbiased,35.5414,34.7613,0.849193
+kodim10,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",35.688,34.7821,0.854925
+kodim10,ISO3200,wavelet,naive,35.6278,34.3777,0.863992
+kodim10,ISO3200,wavelet,GAT + algebraic,35.7616,34.9766,0.866095
+kodim10,ISO3200,wavelet,GAT + unbiased,35.7884,35.0144,0.866356
+kodim10,ISO3200,wavelet,"GAT (est. a,b) + unbiased",35.7714,34.9942,0.864156
+kodim10,ISO3200,bilateral,naive,34.076,33.7298,0.804316
+kodim10,ISO3200,bilateral,GAT + algebraic,34.2886,33.5174,0.800133
+kodim10,ISO3200,bilateral,GAT + unbiased,34.2971,33.5686,0.800857
+kodim10,ISO3200,bilateral,"GAT (est. a,b) + unbiased",34.8538,34.052,0.822988
+kodim10,ISO3200,nlm,naive,36.2259,35.8632,0.885101
+kodim10,ISO3200,nlm,GAT + algebraic,37.1201,36.1866,0.897471
+kodim10,ISO3200,nlm,GAT + unbiased,37.1442,36.2392,0.897577
+kodim10,ISO3200,nlm,"GAT (est. a,b) + unbiased",37.1671,36.2002,0.897127
+kodim10,ISO12800,noisy,none,23.3774,22.0486,0.261424
+kodim10,ISO12800,gaussian,naive,31.0286,30.1261,0.668974
+kodim10,ISO12800,gaussian,GAT + algebraic,27.1279,25.9766,0.435458
+kodim10,ISO12800,gaussian,GAT + unbiased,27.1404,26.1696,0.440275
+kodim10,ISO12800,gaussian,"GAT (est. a,b) + unbiased",27.1438,26.1587,0.439982
+kodim10,ISO12800,wiener_local,naive,31.4035,30.7111,0.727462
+kodim10,ISO12800,wiener_local,GAT + algebraic,31.9323,30.4888,0.732703
+kodim10,ISO12800,wiener_local,GAT + unbiased,32.0547,30.6837,0.735048
+kodim10,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",31.7033,30.3573,0.717142
+kodim10,ISO12800,wavelet,naive,32.5633,31.2179,0.794116
+kodim10,ISO12800,wavelet,GAT + algebraic,32.4687,31.3326,0.796911
+kodim10,ISO12800,wavelet,GAT + unbiased,32.621,31.4926,0.797911
+kodim10,ISO12800,wavelet,"GAT (est. a,b) + unbiased",32.5823,31.4556,0.785648
+kodim10,ISO12800,bilateral,naive,31.2635,30.6374,0.694301
+kodim10,ISO12800,bilateral,GAT + algebraic,31.4262,30.2339,0.68545
+kodim10,ISO12800,bilateral,GAT + unbiased,31.4963,30.3957,0.688749
+kodim10,ISO12800,bilateral,"GAT (est. a,b) + unbiased",31.3157,30.2089,0.677969
+kodim10,ISO12800,nlm,naive,33.2531,32.1954,0.803203
+kodim10,ISO12800,nlm,GAT + algebraic,33.8127,32.4844,0.816465
+kodim10,ISO12800,nlm,GAT + unbiased,33.9669,32.6549,0.817115
+kodim10,ISO12800,nlm,"GAT (est. a,b) + unbiased",33.8437,32.5364,0.809258
+kodim10,"ISO12800, exposure ×0.2",noisy,none,27.5965,12.126,0.0422571
+kodim10,"ISO12800, exposure ×0.2",gaussian,naive,31.4244,15.1963,0.081195
+kodim10,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.2456,14.7068,0.0759544
+kodim10,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,31.7164,15.2656,0.0803641
+kodim10,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.7064,16.1619,0.114923
+kodim10,"ISO12800, exposure ×0.2",wiener_local,naive,38.3033,23.2845,0.362865
+kodim10,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,37.0038,20.3254,0.292195
+kodim10,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,37.8439,21.163,0.308903
+kodim10,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",37.135,20.258,0.268256
+kodim10,"ISO12800, exposure ×0.2",wavelet,naive,42.8979,27.3936,0.726369
+kodim10,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,41.3106,25.806,0.683775
+kodim10,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,42.5886,27.1106,0.692467
+kodim10,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",40.9331,25.0402,0.523882
+kodim10,"ISO12800, exposure ×0.2",bilateral,naive,36.6675,21.1873,0.242594
+kodim10,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,36.0296,19.5847,0.206121
+kodim10,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.6244,20.3073,0.219572
+kodim10,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.3507,19.841,0.203005
+kodim10,"ISO12800, exposure ×0.2",nlm,naive,41.9305,26.7466,0.557213
+kodim10,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,40.8397,24.5469,0.483211
+kodim10,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,41.5737,25.2572,0.500001
+kodim10,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",40.8876,24.4414,0.443541
+kodim11,ISO800,noisy,none,38.6065,34.3482,0.932355
+kodim11,ISO800,gaussian,naive,38.7964,34.6839,0.938099
+kodim11,ISO800,gaussian,GAT + algebraic,38.7416,34.7545,0.93799
+kodim11,ISO800,gaussian,GAT + unbiased,38.7487,34.7921,0.938375
+kodim11,ISO800,gaussian,"GAT (est. a,b) + unbiased",34.894,33.4618,0.937498
+kodim11,ISO800,wiener_local,naive,38.9222,34.1693,0.931341
+kodim11,ISO800,wiener_local,GAT + algebraic,39.3483,35.8007,0.955606
+kodim11,ISO800,wiener_local,GAT + unbiased,39.3529,35.8214,0.955721
+kodim11,ISO800,wiener_local,"GAT (est. a,b) + unbiased",38.2673,34.211,0.922778
+kodim11,ISO800,wavelet,naive,39.0481,34.8854,0.946851
+kodim11,ISO800,wavelet,GAT + algebraic,39.0671,35.1034,0.944006
+kodim11,ISO800,wavelet,GAT + unbiased,39.0712,35.1451,0.944361
+kodim11,ISO800,wavelet,"GAT (est. a,b) + unbiased",37.2563,34.4431,0.947256
+kodim11,ISO800,bilateral,naive,39.0412,35.0853,0.95051
+kodim11,ISO800,bilateral,GAT + algebraic,39.1962,35.633,0.953795
+kodim11,ISO800,bilateral,GAT + unbiased,39.1992,35.6635,0.953981
+kodim11,ISO800,bilateral,"GAT (est. a,b) + unbiased",37.4562,34.5126,0.942615
+kodim11,ISO800,nlm,naive,38.506,33.4219,0.906284
+kodim11,ISO800,nlm,GAT + algebraic,38.9369,35.2997,0.952791
+kodim11,ISO800,nlm,GAT + unbiased,38.9369,35.3447,0.952996
+kodim11,ISO800,nlm,"GAT (est. a,b) + unbiased",37.8104,33.657,0.906978
+kodim11,ISO3200,noisy,none,32.2337,27.1517,0.776528
+kodim11,ISO3200,gaussian,naive,32.7117,27.6934,0.790804
+kodim11,ISO3200,gaussian,GAT + algebraic,32.7083,27.6386,0.789859
+kodim11,ISO3200,gaussian,GAT + unbiased,32.7333,27.7594,0.791554
+kodim11,ISO3200,gaussian,"GAT (est. a,b) + unbiased",31.5165,28.6718,0.838357
+kodim11,ISO3200,wiener_local,naive,33.5302,29.8671,0.859237
+kodim11,ISO3200,wiener_local,GAT + algebraic,33.8727,29.9191,0.863863
+kodim11,ISO3200,wiener_local,GAT + unbiased,33.8984,30.0025,0.864891
+kodim11,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",33.5062,29.776,0.84419
+kodim11,ISO3200,wavelet,naive,33.2688,29.0611,0.839525
+kodim11,ISO3200,wavelet,GAT + algebraic,33.3705,28.9534,0.833503
+kodim11,ISO3200,wavelet,GAT + unbiased,33.3995,29.0661,0.835011
+kodim11,ISO3200,wavelet,"GAT (est. a,b) + unbiased",32.6771,29.1994,0.847672
+kodim11,ISO3200,bilateral,naive,33.4429,30.3851,0.874687
+kodim11,ISO3200,bilateral,GAT + algebraic,33.6972,29.5878,0.852901
+kodim11,ISO3200,bilateral,GAT + unbiased,33.7216,29.6931,0.854044
+kodim11,ISO3200,bilateral,"GAT (est. a,b) + unbiased",33.2559,30.0892,0.866055
+kodim11,ISO3200,nlm,naive,33.0164,29.4016,0.836586
+kodim11,ISO3200,nlm,GAT + algebraic,33.5401,29.7909,0.871247
+kodim11,ISO3200,nlm,GAT + unbiased,33.5565,29.8962,0.871903
+kodim11,ISO3200,nlm,"GAT (est. a,b) + unbiased",33.624,30.1054,0.852377
+kodim11,ISO12800,noisy,none,25.004,19.9526,0.496733
+kodim11,ISO12800,gaussian,naive,27.6141,22.6405,0.600419
+kodim11,ISO12800,gaussian,GAT + algebraic,27.4632,22.466,0.594373
+kodim11,ISO12800,gaussian,GAT + unbiased,27.6473,22.6082,0.596164
+kodim11,ISO12800,gaussian,"GAT (est. a,b) + unbiased",26.882,22.8261,0.612045
+kodim11,ISO12800,wiener_local,naive,27.7031,24.4362,0.659545
+kodim11,ISO12800,wiener_local,GAT + algebraic,28.1442,23.9493,0.650114
+kodim11,ISO12800,wiener_local,GAT + unbiased,28.289,24.0932,0.652652
+kodim11,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",28.2804,24.0711,0.649417
+kodim11,ISO12800,wavelet,naive,27.6549,23.4226,0.62807
+kodim11,ISO12800,wavelet,GAT + algebraic,27.6362,23.3507,0.63061
+kodim11,ISO12800,wavelet,GAT + unbiased,27.7707,23.5347,0.63324
+kodim11,ISO12800,wavelet,"GAT (est. a,b) + unbiased",27.5919,23.5538,0.63513
+kodim11,ISO12800,bilateral,naive,28.2335,25.1307,0.694421
+kodim11,ISO12800,bilateral,GAT + algebraic,28.4059,24.4344,0.666493
+kodim11,ISO12800,bilateral,GAT + unbiased,28.5578,24.5276,0.667608
+kodim11,ISO12800,bilateral,"GAT (est. a,b) + unbiased",28.471,24.436,0.663903
+kodim11,ISO12800,nlm,naive,27.5371,24.9381,0.689471
+kodim11,ISO12800,nlm,GAT + algebraic,28.6447,25.1574,0.699074
+kodim11,ISO12800,nlm,GAT + unbiased,28.7648,25.2761,0.699354
+kodim11,ISO12800,nlm,"GAT (est. a,b) + unbiased",28.716,25.2329,0.693855
+kodim11,"ISO12800, exposure ×0.2",noisy,none,28.385,12.54,0.181297
+kodim11,"ISO12800, exposure ×0.2",gaussian,naive,32.1064,14.6394,0.246053
+kodim11,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.8897,14.5656,0.242956
+kodim11,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,33.0495,14.5945,0.242569
+kodim11,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",33.9067,15.2064,0.268959
+kodim11,"ISO12800, exposure ×0.2",wiener_local,naive,35.5285,18.3625,0.327052
+kodim11,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,35.0593,17.4141,0.301455
+kodim11,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,36.1112,17.6607,0.304329
+kodim11,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",35.9447,17.3715,0.296749
+kodim11,"ISO12800, exposure ×0.2",wavelet,naive,36.525,19.1444,0.364685
+kodim11,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,35.8022,18.0986,0.324578
+kodim11,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,36.3711,18.6745,0.335511
+kodim11,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",36.1951,18.0711,0.313313
+kodim11,"ISO12800, exposure ×0.2",bilateral,naive,35.5785,17.7407,0.329224
+kodim11,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.1336,17.3708,0.314842
+kodim11,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.1079,17.4168,0.314638
+kodim11,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.0363,17.2874,0.309307
+kodim11,"ISO12800, exposure ×0.2",nlm,naive,36.4236,20.3247,0.404551
+kodim11,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,36.4815,19.214,0.348714
+kodim11,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,37.0222,19.3985,0.351104
+kodim11,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",36.9672,19.1285,0.339449
+kodim12,ISO800,noisy,none,34.3901,35.8328,0.909204
+kodim12,ISO800,gaussian,naive,34.8788,36.3266,0.917771
+kodim12,ISO800,gaussian,GAT + algebraic,34.8753,36.345,0.917705
+kodim12,ISO800,gaussian,GAT + unbiased,34.8756,36.3636,0.917941
+kodim12,ISO800,gaussian,"GAT (est. a,b) + unbiased",34.8748,36.3669,0.918037
+kodim12,ISO800,wiener_local,naive,35.5422,37.4883,0.94372
+kodim12,ISO800,wiener_local,GAT + algebraic,35.601,37.8651,0.946077
+kodim12,ISO800,wiener_local,GAT + unbiased,35.6025,37.8749,0.946124
+kodim12,ISO800,wiener_local,"GAT (est. a,b) + unbiased",35.2555,37.6835,0.940843
+kodim12,ISO800,wavelet,naive,35.4709,36.8376,0.939741
+kodim12,ISO800,wavelet,GAT + algebraic,35.4817,37.2647,0.934919
+kodim12,ISO800,wavelet,GAT + unbiased,35.4828,37.2804,0.935079
+kodim12,ISO800,wavelet,"GAT (est. a,b) + unbiased",35.1658,37.227,0.937752
+kodim12,ISO800,bilateral,naive,35.5137,37.758,0.948533
+kodim12,ISO800,bilateral,GAT + algebraic,35.5363,37.6318,0.942493
+kodim12,ISO800,bilateral,GAT + unbiased,35.537,37.6439,0.94259
+kodim12,ISO800,bilateral,"GAT (est. a,b) + unbiased",35.6899,37.8994,0.946102
+kodim12,ISO800,nlm,naive,34.8675,36.2113,0.9303
+kodim12,ISO800,nlm,GAT + algebraic,35.0232,37.3936,0.944345
+kodim12,ISO800,nlm,GAT + unbiased,35.023,37.4056,0.944387
+kodim12,ISO800,nlm,"GAT (est. a,b) + unbiased",35.2289,37.6797,0.944602
+kodim12,ISO3200,noisy,none,28.205,29.094,0.721302
+kodim12,ISO3200,gaussian,naive,30.5409,31.6572,0.82309
+kodim12,ISO3200,gaussian,GAT + algebraic,28.7529,29.6458,0.740527
+kodim12,ISO3200,gaussian,GAT + unbiased,28.7528,29.7377,0.741973
+kodim12,ISO3200,gaussian,"GAT (est. a,b) + unbiased",30.4829,31.8633,0.822779
+kodim12,ISO3200,wiener_local,naive,30.4345,32.594,0.852868
+kodim12,ISO3200,wiener_local,GAT + algebraic,30.9024,32.8335,0.850233
+kodim12,ISO3200,wiener_local,GAT + unbiased,30.9099,32.8999,0.851067
+kodim12,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",30.7408,32.6574,0.844014
+kodim12,ISO3200,wavelet,naive,30.4676,31.8549,0.839117
+kodim12,ISO3200,wavelet,GAT + algebraic,30.7437,32.2505,0.832493
+kodim12,ISO3200,wavelet,GAT + unbiased,30.7517,32.3301,0.833648
+kodim12,ISO3200,wavelet,"GAT (est. a,b) + unbiased",30.7363,32.2872,0.834134
+kodim12,ISO3200,bilateral,naive,31.0276,33.2479,0.870142
+kodim12,ISO3200,bilateral,GAT + algebraic,30.704,32.2433,0.831772
+kodim12,ISO3200,bilateral,GAT + unbiased,30.7088,32.3193,0.832831
+kodim12,ISO3200,bilateral,"GAT (est. a,b) + unbiased",31.0406,33.1572,0.854237
+kodim12,ISO3200,nlm,naive,30.4024,32.4807,0.857151
+kodim12,ISO3200,nlm,GAT + algebraic,30.9133,33.1012,0.870165
+kodim12,ISO3200,nlm,GAT + unbiased,30.9196,33.1542,0.870507
+kodim12,ISO3200,nlm,"GAT (est. a,b) + unbiased",31.2563,33.4584,0.865086
+kodim12,ISO12800,noisy,none,21.6798,21.9439,0.417051
+kodim12,ISO12800,gaussian,naive,26.7566,27.5161,0.681598
+kodim12,ISO12800,gaussian,GAT + algebraic,25.0929,25.0774,0.5598
+kodim12,ISO12800,gaussian,GAT + unbiased,25.1317,25.3015,0.562939
+kodim12,ISO12800,gaussian,"GAT (est. a,b) + unbiased",25.1324,25.2843,0.56266
+kodim12,ISO12800,wiener_local,naive,25.9974,28.0803,0.691479
+kodim12,ISO12800,wiener_local,GAT + algebraic,26.8399,27.6423,0.668006
+kodim12,ISO12800,wiener_local,GAT + unbiased,26.9013,27.8744,0.671164
+kodim12,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",26.8278,27.6268,0.664504
+kodim12,ISO12800,wavelet,naive,26.1551,27.137,0.665655
+kodim12,ISO12800,wavelet,GAT + algebraic,26.6408,27.3057,0.661731
+kodim12,ISO12800,wavelet,GAT + unbiased,26.6981,27.5793,0.665547
+kodim12,ISO12800,wavelet,"GAT (est. a,b) + unbiased",26.6944,27.3975,0.657711
+kodim12,ISO12800,bilateral,naive,26.8371,28.8979,0.71171
+kodim12,ISO12800,bilateral,GAT + algebraic,27.3222,28.1388,0.682438
+kodim12,ISO12800,bilateral,GAT + unbiased,27.3803,28.3599,0.685639
+kodim12,ISO12800,bilateral,"GAT (est. a,b) + unbiased",27.3239,28.2078,0.68029
+kodim12,ISO12800,nlm,naive,26.8929,29.2349,0.742873
+kodim12,ISO12800,nlm,GAT + algebraic,27.8792,29.4346,0.727155
+kodim12,ISO12800,nlm,GAT + unbiased,27.9393,29.6156,0.728954
+kodim12,ISO12800,nlm,"GAT (est. a,b) + unbiased",27.9531,29.4343,0.725342
+kodim12,"ISO12800, exposure ×0.2",noisy,none,26.6015,13.2451,0.117737
+kodim12,"ISO12800, exposure ×0.2",gaussian,naive,30.4015,16.5758,0.196389
+kodim12,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,30.2777,16.2177,0.188648
+kodim12,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,30.5833,16.5181,0.192861
+kodim12,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",30.5955,16.5049,0.192637
+kodim12,"ISO12800, exposure ×0.2",wiener_local,naive,34.7616,21.8633,0.373813
+kodim12,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,35.0302,20.3609,0.346427
+kodim12,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,35.5536,20.9182,0.354402
+kodim12,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",35.1798,20.5258,0.339196
+kodim12,"ISO12800, exposure ×0.2",wavelet,naive,36.7827,22.7609,0.477327
+kodim12,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,36.4956,21.7642,0.456324
+kodim12,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,36.9597,22.7317,0.469787
+kodim12,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",36.6788,22.1721,0.430593
+kodim12,"ISO12800, exposure ×0.2",bilateral,naive,34.5515,21.0505,0.339431
+kodim12,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,34.5227,20.0368,0.320993
+kodim12,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,34.918,20.4113,0.327569
+kodim12,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",34.7431,20.2217,0.318801
+kodim12,"ISO12800, exposure ×0.2",nlm,naive,37.4007,25.0189,0.535403
+kodim12,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,37.5995,23.153,0.466703
+kodim12,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,38.0567,23.9302,0.477095
+kodim12,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",37.8549,23.5495,0.45868
+kodim13,ISO800,noisy,none,38.3372,34.8261,0.960098
+kodim13,ISO800,gaussian,naive,38.2883,35.0663,0.962745
+kodim13,ISO800,gaussian,GAT + algebraic,38.1866,35.1381,0.962634
+kodim13,ISO800,gaussian,GAT + unbiased,38.1941,35.1585,0.962754
+kodim13,ISO800,gaussian,"GAT (est. a,b) + unbiased",30.5207,30.2526,0.927751
+kodim13,ISO800,wiener_local,naive,36.1112,30.4232,0.838994
+kodim13,ISO800,wiener_local,GAT + algebraic,38.6082,35.3633,0.962616
+kodim13,ISO800,wiener_local,GAT + unbiased,38.6114,35.3697,0.96257
+kodim13,ISO800,wiener_local,"GAT (est. a,b) + unbiased",30.9503,27.0643,0.646795
+kodim13,ISO800,wavelet,naive,37.6006,33.0829,0.932606
+kodim13,ISO800,wavelet,GAT + algebraic,38.5148,35.1912,0.962804
+kodim13,ISO800,wavelet,GAT + unbiased,38.5179,35.2165,0.962916
+kodim13,ISO800,wavelet,"GAT (est. a,b) + unbiased",27.4125,26.3467,0.756035
+kodim13,ISO800,bilateral,naive,37.1807,32.2444,0.90686
+kodim13,ISO800,bilateral,GAT + algebraic,38.3956,35.1699,0.962422
+kodim13,ISO800,bilateral,GAT + unbiased,38.3981,35.1867,0.962433
+kodim13,ISO800,bilateral,"GAT (est. a,b) + unbiased",30.4335,27.6778,0.752145
+kodim13,ISO800,nlm,naive,35.5952,29.4406,0.776405
+kodim13,ISO800,nlm,GAT + algebraic,38.3495,34.8705,0.960444
+kodim13,ISO800,nlm,GAT + unbiased,38.3477,34.9108,0.960642
+kodim13,ISO800,nlm,"GAT (est. a,b) + unbiased",29.8817,26.2606,0.604588
+kodim13,ISO3200,noisy,none,31.9943,27.6864,0.838718
+kodim13,ISO3200,gaussian,naive,30.0346,28.2613,0.865415
+kodim13,ISO3200,gaussian,GAT + algebraic,32.4021,28.1971,0.849168
+kodim13,ISO3200,gaussian,GAT + unbiased,32.4135,28.3224,0.850745
+kodim13,ISO3200,gaussian,"GAT (est. a,b) + unbiased",24.8447,25.0572,0.745329
+kodim13,ISO3200,wiener_local,naive,32.0066,27.7699,0.721602
+kodim13,ISO3200,wiener_local,GAT + algebraic,32.8905,29.4823,0.865216
+kodim13,ISO3200,wiener_local,GAT + unbiased,32.9056,29.5284,0.865217
+kodim13,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",29.9242,26.6903,0.648225
+kodim13,ISO3200,wavelet,naive,32.5552,28.9804,0.852919
+kodim13,ISO3200,wavelet,GAT + algebraic,32.5677,28.9525,0.863387
+kodim13,ISO3200,wavelet,GAT + unbiased,32.5852,29.046,0.864342
+kodim13,ISO3200,wavelet,"GAT (est. a,b) + unbiased",27.083,25.9673,0.741791
+kodim13,ISO3200,bilateral,naive,31.9803,28.2656,0.784698
+kodim13,ISO3200,bilateral,GAT + algebraic,32.7512,29.3526,0.871751
+kodim13,ISO3200,bilateral,GAT + unbiased,32.7668,29.4293,0.872202
+kodim13,ISO3200,bilateral,"GAT (est. a,b) + unbiased",29.5518,27.2679,0.751747
+kodim13,ISO3200,nlm,naive,31.5437,27.2523,0.693517
+kodim13,ISO3200,nlm,GAT + algebraic,32.3621,28.8279,0.856455
+kodim13,ISO3200,nlm,GAT + unbiased,32.3686,28.9116,0.856797
+kodim13,ISO3200,nlm,"GAT (est. a,b) + unbiased",29.1182,26.0768,0.613197
+kodim13,ISO12800,noisy,none,24.7923,20.0543,0.538835
+kodim13,ISO12800,gaussian,naive,26.7663,22.8866,0.639532
+kodim13,ISO12800,gaussian,GAT + algebraic,26.561,22.6312,0.630546
+kodim13,ISO12800,gaussian,GAT + unbiased,26.677,22.8603,0.634294
+kodim13,ISO12800,gaussian,"GAT (est. a,b) + unbiased",24.3449,23.2583,0.629076
+kodim13,ISO12800,wiener_local,naive,27.0615,24.3721,0.590535
+kodim13,ISO12800,wiener_local,GAT + algebraic,27.1223,23.922,0.623864
+kodim13,ISO12800,wiener_local,GAT + unbiased,27.2115,24.0902,0.625383
+kodim13,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",26.8483,23.6504,0.598093
+kodim13,ISO12800,wavelet,naive,26.9258,23.649,0.641144
+kodim13,ISO12800,wavelet,GAT + algebraic,26.5782,23.1891,0.630667
+kodim13,ISO12800,wavelet,GAT + unbiased,26.669,23.4134,0.633887
+kodim13,ISO12800,wavelet,"GAT (est. a,b) + unbiased",25.7422,23.2361,0.615873
+kodim13,ISO12800,bilateral,naive,27.4092,25.1069,0.673821
+kodim13,ISO12800,bilateral,GAT + algebraic,27.1907,24.4048,0.65897
+kodim13,ISO12800,bilateral,GAT + unbiased,27.3029,24.5273,0.65908
+kodim13,ISO12800,bilateral,"GAT (est. a,b) + unbiased",26.7054,23.8965,0.632815
+kodim13,ISO12800,nlm,naive,26.7783,24.3,0.574902
+kodim13,ISO12800,nlm,GAT + algebraic,27.0173,24.5434,0.632693
+kodim13,ISO12800,nlm,GAT + unbiased,27.0963,24.6177,0.630444
+kodim13,ISO12800,nlm,"GAT (est. a,b) + unbiased",26.5778,24.3416,0.603033
+kodim13,"ISO12800, exposure ×0.2",noisy,none,28.2788,12.483,0.188147
+kodim13,"ISO12800, exposure ×0.2",gaussian,naive,31.9236,14.6037,0.249791
+kodim13,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.6982,14.4342,0.244248
+kodim13,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,32.785,14.6099,0.246246
+kodim13,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",34.8655,16.7782,0.303288
+kodim13,"ISO12800, exposure ×0.2",wiener_local,naive,35.0016,18.5154,0.307855
+kodim13,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,34.1697,17.1308,0.273823
+kodim13,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,35.0064,17.6264,0.279915
+kodim13,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",34.8876,17.3224,0.271893
+kodim13,"ISO12800, exposure ×0.2",wavelet,naive,35.3351,19.4699,0.334544
+kodim13,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,34.5498,17.7769,0.287593
+kodim13,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,35.0099,18.5702,0.298125
+kodim13,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",34.884,18.0525,0.285091
+kodim13,"ISO12800, exposure ×0.2",bilateral,naive,35.003,17.8827,0.328116
+kodim13,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,34.3301,17.1813,0.299963
+kodim13,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,35.1399,17.4977,0.303532
+kodim13,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",35.0509,17.3079,0.295809
+kodim13,"ISO12800, exposure ×0.2",nlm,naive,35.5964,20.5877,0.368573
+kodim13,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,35.0324,19.0577,0.313272
+kodim13,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,35.4937,19.6342,0.319075
+kodim13,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",35.3631,19.2355,0.304419
+kodim14,ISO800,noisy,none,36.4397,34.8757,0.937641
+kodim14,ISO800,gaussian,naive,36.8251,35.269,0.943246
+kodim14,ISO800,gaussian,GAT + algebraic,36.8058,35.3142,0.943134
+kodim14,ISO800,gaussian,GAT + unbiased,36.8096,35.3477,0.943469
+kodim14,ISO800,gaussian,"GAT (est. a,b) + unbiased",36.814,35.3489,0.943694
+kodim14,ISO800,wiener_local,naive,37.1985,33.9656,0.936493
+kodim14,ISO800,wiener_local,GAT + algebraic,37.7022,36.3209,0.961299
+kodim14,ISO800,wiener_local,GAT + unbiased,37.7054,36.3303,0.961343
+kodim14,ISO800,wiener_local,"GAT (est. a,b) + unbiased",37.5479,35.6835,0.953374
+kodim14,ISO800,wavelet,naive,37.0757,34.5341,0.948283
+kodim14,ISO800,wavelet,GAT + algebraic,37.2755,35.8262,0.951669
+kodim14,ISO800,wavelet,GAT + unbiased,37.2786,35.8568,0.951933
+kodim14,ISO800,wavelet,"GAT (est. a,b) + unbiased",37.1761,35.5767,0.955591
+kodim14,ISO800,bilateral,naive,37.168,35.0309,0.951679
+kodim14,ISO800,bilateral,GAT + algebraic,37.446,36.0904,0.958492
+kodim14,ISO800,bilateral,GAT + unbiased,37.4488,36.1136,0.958629
+kodim14,ISO800,bilateral,"GAT (est. a,b) + unbiased",37.5378,36.0969,0.960708
+kodim14,ISO800,nlm,naive,36.4212,32.695,0.907464
+kodim14,ISO800,nlm,GAT + algebraic,37.1594,35.7691,0.958604
+kodim14,ISO800,nlm,GAT + unbiased,37.1596,35.801,0.958703
+kodim14,ISO800,nlm,"GAT (est. a,b) + unbiased",37.2156,35.3537,0.948943
+kodim14,ISO3200,noisy,none,30.2176,27.8548,0.795983
+kodim14,ISO3200,gaussian,naive,30.7428,28.3857,0.810064
+kodim14,ISO3200,gaussian,GAT + algebraic,30.7414,28.3438,0.809446
+kodim14,ISO3200,gaussian,GAT + unbiased,30.7529,28.4429,0.810583
+kodim14,ISO3200,gaussian,"GAT (est. a,b) + unbiased",31.3262,29.7953,0.862278
+kodim14,ISO3200,wiener_local,naive,31.9651,30.2229,0.86746
+kodim14,ISO3200,wiener_local,GAT + algebraic,32.7013,30.6333,0.882549
+kodim14,ISO3200,wiener_local,GAT + unbiased,32.718,30.6992,0.883321
+kodim14,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",32.3695,30.4258,0.875289
+kodim14,ISO3200,wavelet,naive,31.6053,29.6171,0.863304
+kodim14,ISO3200,wavelet,GAT + algebraic,32.1318,30.0096,0.862727
+kodim14,ISO3200,wavelet,GAT + unbiased,32.1497,30.1047,0.863912
+kodim14,ISO3200,wavelet,"GAT (est. a,b) + unbiased",32.0693,30.1809,0.871931
+kodim14,ISO3200,bilateral,naive,31.7144,30.743,0.878811
+kodim14,ISO3200,bilateral,GAT + algebraic,32.3167,30.2315,0.869086
+kodim14,ISO3200,bilateral,GAT + unbiased,32.3323,30.3187,0.870015
+kodim14,ISO3200,bilateral,"GAT (est. a,b) + unbiased",32.5555,30.8621,0.885575
+kodim14,ISO3200,nlm,naive,30.9242,29.1443,0.827469
+kodim14,ISO3200,nlm,GAT + algebraic,32.2199,30.3594,0.887949
+kodim14,ISO3200,nlm,GAT + unbiased,32.2308,30.4399,0.888415
+kodim14,ISO3200,nlm,"GAT (est. a,b) + unbiased",32.7566,30.9691,0.886206
+kodim14,ISO12800,noisy,none,23.3783,20.8112,0.520724
+kodim14,ISO12800,gaussian,naive,26.56,23.7033,0.646693
+kodim14,ISO12800,gaussian,GAT + algebraic,26.4751,23.5636,0.642155
+kodim14,ISO12800,gaussian,GAT + unbiased,26.5839,23.6806,0.64384
+kodim14,ISO12800,gaussian,"GAT (est. a,b) + unbiased",26.5854,23.6857,0.643973
+kodim14,ISO12800,wiener_local,naive,26.3721,25.0774,0.678845
+kodim14,ISO12800,wiener_local,GAT + algebraic,27.4785,24.9115,0.702143
+kodim14,ISO12800,wiener_local,GAT + unbiased,27.5832,25.0319,0.703925
+kodim14,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",27.6193,25.043,0.70324
+kodim14,ISO12800,wavelet,naive,26.4932,24.6963,0.686424
+kodim14,ISO12800,wavelet,GAT + algebraic,27.2501,24.7663,0.70122
+kodim14,ISO12800,wavelet,GAT + unbiased,27.3417,24.9434,0.703833
+kodim14,ISO12800,wavelet,"GAT (est. a,b) + unbiased",27.3112,24.918,0.704327
+kodim14,ISO12800,bilateral,naive,27.381,26.0725,0.728481
+kodim14,ISO12800,bilateral,GAT + algebraic,28.0384,25.5713,0.721349
+kodim14,ISO12800,bilateral,GAT + unbiased,28.1513,25.6406,0.721886
+kodim14,ISO12800,bilateral,"GAT (est. a,b) + unbiased",28.1649,25.6484,0.722195
+kodim14,ISO12800,nlm,naive,26.3729,25.4349,0.698548
+kodim14,ISO12800,nlm,GAT + algebraic,28.3397,26.1661,0.743736
+kodim14,ISO12800,nlm,GAT + unbiased,28.4509,26.2677,0.744437
+kodim14,ISO12800,nlm,"GAT (est. a,b) + unbiased",28.4664,26.269,0.740938
+kodim14,"ISO12800, exposure ×0.2",noisy,none,27.6109,12.6984,0.180679
+kodim14,"ISO12800, exposure ×0.2",gaussian,naive,31.3706,15.297,0.266359
+kodim14,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.205,15.106,0.260153
+kodim14,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,31.8852,15.2504,0.262654
+kodim14,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.7704,15.9605,0.302906
+kodim14,"ISO12800, exposure ×0.2",wiener_local,naive,34.5949,19.4337,0.393612
+kodim14,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,34.9868,18.5673,0.387744
+kodim14,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,35.7686,18.7714,0.39144
+kodim14,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",35.4175,18.2771,0.372633
+kodim14,"ISO12800, exposure ×0.2",wavelet,naive,35.7475,20.0061,0.443018
+kodim14,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,35.8145,19.4591,0.441054
+kodim14,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,36.2858,19.9308,0.44979
+kodim14,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",35.9208,19.1139,0.406339
+kodim14,"ISO12800, exposure ×0.2",bilateral,naive,34.8867,18.9941,0.39104
+kodim14,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,34.8965,18.4033,0.376666
+kodim14,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,35.5794,18.4762,0.379523
+kodim14,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",35.4265,18.2387,0.36827
+kodim14,"ISO12800, exposure ×0.2",nlm,naive,35.9378,21.0638,0.453609
+kodim14,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,36.4687,20.2625,0.43749
+kodim14,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,36.9422,20.3611,0.438586
+kodim14,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",36.8246,19.9863,0.423187
+kodim15,ISO800,noisy,none,39.7989,33.836,0.850482
+kodim15,ISO800,gaussian,naive,40.2175,34.3859,0.86375
+kodim15,ISO800,gaussian,GAT + algebraic,40.206,34.3577,0.863267
+kodim15,ISO800,gaussian,GAT + unbiased,40.21,34.4191,0.864042
+kodim15,ISO800,gaussian,"GAT (est. a,b) + unbiased",40.1935,34.367,0.863232
+kodim15,ISO800,wiener_local,naive,40.6998,36.3091,0.912838
+kodim15,ISO800,wiener_local,GAT + algebraic,41.1494,36.6196,0.920561
+kodim15,ISO800,wiener_local,GAT + unbiased,41.1555,36.6494,0.920871
+kodim15,ISO800,wiener_local,"GAT (est. a,b) + unbiased",40.5983,36.0392,0.904457
+kodim15,ISO800,wavelet,naive,40.4116,35.6065,0.898073
+kodim15,ISO800,wavelet,GAT + algebraic,40.6724,35.6847,0.898729
+kodim15,ISO800,wavelet,GAT + unbiased,40.6784,35.7386,0.899324
+kodim15,ISO800,wavelet,"GAT (est. a,b) + unbiased",37.9694,34.9525,0.899461
+kodim15,ISO800,bilateral,naive,40.6066,36.8027,0.924961
+kodim15,ISO800,bilateral,GAT + algebraic,40.9386,36.1812,0.912405
+kodim15,ISO800,bilateral,GAT + unbiased,40.9435,36.2252,0.912769
+kodim15,ISO800,bilateral,"GAT (est. a,b) + unbiased",40.9178,36.4317,0.917733
+kodim15,ISO800,nlm,naive,40.2314,35.3203,0.889781
+kodim15,ISO800,nlm,GAT + algebraic,40.7978,36.3932,0.924775
+kodim15,ISO800,nlm,GAT + unbiased,40.8009,36.4452,0.924982
+kodim15,ISO800,nlm,"GAT (est. a,b) + unbiased",40.4404,35.803,0.899972
+kodim15,ISO3200,noisy,none,33.3026,26.5382,0.579303
+kodim15,ISO3200,gaussian,naive,33.838,27.0575,0.600927
+kodim15,ISO3200,gaussian,GAT + algebraic,33.8395,27.0208,0.599878
+kodim15,ISO3200,gaussian,GAT + unbiased,33.8809,27.1375,0.60227
+kodim15,ISO3200,gaussian,"GAT (est. a,b) + unbiased",34.8701,29.4136,0.70479
+kodim15,ISO3200,wiener_local,naive,35.1262,31.4802,0.790095
+kodim15,ISO3200,wiener_local,GAT + algebraic,35.9799,30.9425,0.774997
+kodim15,ISO3200,wiener_local,GAT + unbiased,36.0149,31.067,0.777184
+kodim15,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",35.9195,31.2559,0.789703
+kodim15,ISO3200,wavelet,naive,34.7575,29.6487,0.712363
+kodim15,ISO3200,wavelet,GAT + algebraic,35.2236,30.33,0.751226
+kodim15,ISO3200,wavelet,GAT + unbiased,35.2556,30.4785,0.754026
+kodim15,ISO3200,wavelet,"GAT (est. a,b) + unbiased",34.2589,30.4699,0.76503
+kodim15,ISO3200,bilateral,naive,34.7807,30.9607,0.768022
+kodim15,ISO3200,bilateral,GAT + algebraic,35.552,29.9514,0.732182
+kodim15,ISO3200,bilateral,GAT + unbiased,35.5882,30.0657,0.734072
+kodim15,ISO3200,bilateral,"GAT (est. a,b) + unbiased",35.8242,31.4456,0.794092
+kodim15,ISO3200,nlm,naive,34.5767,31.3464,0.804364
+kodim15,ISO3200,nlm,GAT + algebraic,35.7067,31.7276,0.824855
+kodim15,ISO3200,nlm,GAT + unbiased,35.7269,31.8302,0.825393
+kodim15,ISO3200,nlm,"GAT (est. a,b) + unbiased",35.9855,32.1745,0.821059
+kodim15,ISO12800,noisy,none,25.7829,19.5734,0.277421
+kodim15,ISO12800,gaussian,naive,29.1696,22.3078,0.383551
+kodim15,ISO12800,gaussian,GAT + algebraic,29.0551,22.1408,0.377944
+kodim15,ISO12800,gaussian,GAT + unbiased,29.3991,22.271,0.380453
+kodim15,ISO12800,gaussian,"GAT (est. a,b) + unbiased",29.544,23.1264,0.421278
+kodim15,ISO12800,wiener_local,naive,29.6495,26.3969,0.588815
+kodim15,ISO12800,wiener_local,GAT + algebraic,30.81,25.3528,0.547524
+kodim15,ISO12800,wiener_local,GAT + unbiased,31.0707,25.6659,0.555666
+kodim15,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",31.0686,25.6169,0.553073
+kodim15,ISO12800,wavelet,naive,29.8574,24.7809,0.491017
+kodim15,ISO12800,wavelet,GAT + algebraic,30.2774,25.1881,0.542511
+kodim15,ISO12800,wavelet,GAT + unbiased,30.454,25.5958,0.552338
+kodim15,ISO12800,wavelet,"GAT (est. a,b) + unbiased",30.4295,25.5864,0.552128
+kodim15,ISO12800,bilateral,naive,30.2687,26.1344,0.558861
+kodim15,ISO12800,bilateral,GAT + algebraic,31.067,25.3224,0.525731
+kodim15,ISO12800,bilateral,GAT + unbiased,31.3264,25.4832,0.53031
+kodim15,ISO12800,bilateral,"GAT (est. a,b) + unbiased",31.3208,25.4637,0.529478
+kodim15,ISO12800,nlm,naive,29.4953,27.676,0.695257
+kodim15,ISO12800,nlm,GAT + algebraic,31.6312,27.373,0.646172
+kodim15,ISO12800,nlm,GAT + unbiased,31.7842,27.651,0.653016
+kodim15,ISO12800,nlm,"GAT (est. a,b) + unbiased",31.776,27.5864,0.649377
+kodim15,"ISO12800, exposure ×0.2",noisy,none,28.6883,12.5669,0.0805879
+kodim15,"ISO12800, exposure ×0.2",gaussian,naive,32.4887,14.6124,0.120611
+kodim15,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,32.241,14.6618,0.11949
+kodim15,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,33.7995,14.5172,0.118705
+kodim15,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",34.6633,15.1693,0.1367
+kodim15,"ISO12800, exposure ×0.2",wiener_local,naive,37.1298,18.9693,0.232047
+kodim15,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,36.5121,18.0321,0.209899
+kodim15,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,38.3617,18.2389,0.215256
+kodim15,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",38.0213,17.8169,0.201529
+kodim15,"ISO12800, exposure ×0.2",wavelet,naive,39.692,21.1841,0.371228
+kodim15,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,38.4065,19.2124,0.281493
+kodim15,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,39.5575,20.3151,0.312779
+kodim15,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",38.9423,18.9919,0.242169
+kodim15,"ISO12800, exposure ×0.2",bilateral,naive,36.7434,17.782,0.19433
+kodim15,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,36.259,17.6618,0.191983
+kodim15,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,37.8564,17.5481,0.192424
+kodim15,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",37.7159,17.3755,0.186728
+kodim15,"ISO12800, exposure ×0.2",nlm,naive,38.6098,22.1207,0.371202
+kodim15,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,39.3111,20.2296,0.283256
+kodim15,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,40.3837,20.832,0.300634
+kodim15,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",40.1247,20.2152,0.270233
+kodim16,ISO800,noisy,none,37.7764,35.2865,0.896895
+kodim16,ISO800,gaussian,naive,38.2818,35.8023,0.906667
+kodim16,ISO800,gaussian,GAT + algebraic,38.2765,35.7991,0.906587
+kodim16,ISO800,gaussian,GAT + unbiased,38.277,35.8166,0.906732
+kodim16,ISO800,gaussian,"GAT (est. a,b) + unbiased",38.2782,35.8208,0.906771
+kodim16,ISO800,wiener_local,naive,39.4474,35.3802,0.902996
+kodim16,ISO800,wiener_local,GAT + algebraic,40.4312,37.0962,0.938319
+kodim16,ISO800,wiener_local,GAT + unbiased,40.4355,37.1033,0.93831
+kodim16,ISO800,wiener_local,"GAT (est. a,b) + unbiased",40.3508,36.7663,0.931339
+kodim16,ISO800,wavelet,naive,39.3516,35.8845,0.926356
+kodim16,ISO800,wavelet,GAT + algebraic,39.5134,36.7846,0.930097
+kodim16,ISO800,wavelet,GAT + unbiased,39.5166,36.7962,0.930157
+kodim16,ISO800,wavelet,"GAT (est. a,b) + unbiased",39.6328,36.6842,0.933095
+kodim16,ISO800,bilateral,naive,39.7277,36.5817,0.928338
+kodim16,ISO800,bilateral,GAT + algebraic,40.0674,36.9802,0.935896
+kodim16,ISO800,bilateral,GAT + unbiased,40.0701,36.9935,0.935931
+kodim16,ISO800,bilateral,"GAT (est. a,b) + unbiased",40.2274,37.1239,0.937431
+kodim16,ISO800,nlm,naive,39.1411,35.3004,0.903247
+kodim16,ISO800,nlm,GAT + algebraic,40.1176,36.7054,0.938544
+kodim16,ISO800,nlm,GAT + unbiased,40.1183,36.7303,0.938634
+kodim16,ISO800,nlm,"GAT (est. a,b) + unbiased",40.3511,36.9388,0.938582
+kodim16,ISO3200,noisy,none,31.4737,28.5367,0.681998
+kodim16,ISO3200,gaussian,naive,32.0279,29.1478,0.705024
+kodim16,ISO3200,gaussian,GAT + algebraic,32.0282,29.1024,0.704189
+kodim16,ISO3200,gaussian,GAT + unbiased,32.0273,29.191,0.705835
+kodim16,ISO3200,gaussian,"GAT (est. a,b) + unbiased",32.0286,29.1962,0.705897
+kodim16,ISO3200,wiener_local,naive,34.6486,31.516,0.790494
+kodim16,ISO3200,wiener_local,GAT + algebraic,35.671,32.0027,0.832343
+kodim16,ISO3200,wiener_local,GAT + unbiased,35.6927,32.0494,0.832577
+kodim16,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",35.6692,32.1064,0.829766
+kodim16,ISO3200,wavelet,naive,34.6076,31.4031,0.812846
+kodim16,ISO3200,wavelet,GAT + algebraic,34.9943,31.8362,0.829628
+kodim16,ISO3200,wavelet,GAT + unbiased,35.0165,31.8841,0.83006
+kodim16,ISO3200,wavelet,"GAT (est. a,b) + unbiased",35.0158,31.8892,0.832402
+kodim16,ISO3200,bilateral,naive,34.2487,31.8688,0.806666
+kodim16,ISO3200,bilateral,GAT + algebraic,34.8987,31.5705,0.814285
+kodim16,ISO3200,bilateral,GAT + unbiased,34.9112,31.6393,0.814975
+kodim16,ISO3200,bilateral,"GAT (est. a,b) + unbiased",34.9417,31.8266,0.817934
+kodim16,ISO3200,nlm,naive,34.1794,31.1133,0.773713
+kodim16,ISO3200,nlm,GAT + algebraic,36.0907,32.2546,0.85837
+kodim16,ISO3200,nlm,GAT + unbiased,36.1108,32.3158,0.858413
+kodim16,ISO3200,nlm,"GAT (est. a,b) + unbiased",36.1277,32.4609,0.855095
+kodim16,ISO12800,noisy,none,24.4124,20.41,0.314379
+kodim16,ISO12800,gaussian,naive,28.0245,24.3509,0.476308
+kodim16,ISO12800,gaussian,GAT + algebraic,27.955,23.9376,0.464811
+kodim16,ISO12800,gaussian,GAT + unbiased,28.0155,24.2577,0.471596
+kodim16,ISO12800,gaussian,"GAT (est. a,b) + unbiased",28.0195,24.2612,0.47172
+kodim16,ISO12800,wiener_local,naive,29.8772,27.2014,0.580072
+kodim16,ISO12800,wiener_local,GAT + algebraic,31.1812,26.9284,0.640571
+kodim16,ISO12800,wiener_local,GAT + unbiased,31.3405,27.1438,0.643339
+kodim16,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",31.2456,27.0927,0.639198
+kodim16,ISO12800,wavelet,naive,30.5457,27.2915,0.640582
+kodim16,ISO12800,wavelet,GAT + algebraic,30.7747,27.2575,0.6686
+kodim16,ISO12800,wavelet,GAT + unbiased,30.9063,27.4518,0.67079
+kodim16,ISO12800,wavelet,"GAT (est. a,b) + unbiased",30.9023,27.4138,0.665243
+kodim16,ISO12800,bilateral,naive,30.5532,27.832,0.635559
+kodim16,ISO12800,bilateral,GAT + algebraic,31.0964,27.2234,0.638504
+kodim16,ISO12800,bilateral,GAT + unbiased,31.2269,27.407,0.641652
+kodim16,ISO12800,bilateral,"GAT (est. a,b) + unbiased",31.1777,27.3854,0.638836
+kodim16,ISO12800,nlm,naive,30.8034,28.0515,0.636959
+kodim16,ISO12800,nlm,GAT + algebraic,32.3896,28.5064,0.707164
+kodim16,ISO12800,nlm,GAT + unbiased,32.5589,28.619,0.70678
+kodim16,ISO12800,nlm,"GAT (est. a,b) + unbiased",32.5366,28.6181,0.706069
+kodim16,"ISO12800, exposure ×0.2",noisy,none,28.1015,12.31,0.0732032
+kodim16,"ISO12800, exposure ×0.2",gaussian,naive,31.9167,14.6711,0.113182
+kodim16,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.7045,14.3984,0.109554
+kodim16,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,32.6369,14.7529,0.112218
+kodim16,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.6744,14.7359,0.112148
+kodim16,"ISO12800, exposure ×0.2",wiener_local,naive,37.6028,20.4498,0.264347
+kodim16,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,36.7304,18.2973,0.240109
+kodim16,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,37.9941,19.1596,0.254644
+kodim16,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",37.6239,18.84,0.239078
+kodim16,"ISO12800, exposure ×0.2",wavelet,naive,40.9632,23.7313,0.522352
+kodim16,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,39.5004,21.2272,0.440699
+kodim16,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,40.4627,22.7229,0.460701
+kodim16,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",39.7474,21.5243,0.375944
+kodim16,"ISO12800, exposure ×0.2",bilateral,naive,36.7228,18.8001,0.217923
+kodim16,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,36.131,17.9395,0.202131
+kodim16,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,37.1325,18.5943,0.21202
+kodim16,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.9761,18.412,0.204913
+kodim16,"ISO12800, exposure ×0.2",nlm,naive,40.5928,23.9995,0.42253
+kodim16,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,39.9207,21.5745,0.37678
+kodim16,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,40.7942,22.4481,0.39288
+kodim16,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",40.5273,22.1436,0.368493
+kodim17,ISO800,noisy,none,36.8901,35.5758,0.90858
+kodim17,ISO800,gaussian,naive,37.4111,36.1109,0.917676
+kodim17,ISO800,gaussian,GAT + algebraic,37.4111,36.1055,0.917617
+kodim17,ISO800,gaussian,GAT + unbiased,37.4119,36.1201,0.917753
+kodim17,ISO800,gaussian,"GAT (est. a,b) + unbiased",37.411,36.1217,0.917798
+kodim17,ISO800,wiener_local,naive,38.7365,37.1666,0.942336
+kodim17,ISO800,wiener_local,GAT + algebraic,38.8806,37.7758,0.948442
+kodim17,ISO800,wiener_local,GAT + unbiased,38.8849,37.7827,0.948454
+kodim17,ISO800,wiener_local,"GAT (est. a,b) + unbiased",38.9421,37.8661,0.948482
+kodim17,ISO800,wavelet,naive,38.4465,36.9031,0.941338
+kodim17,ISO800,wavelet,GAT + algebraic,38.477,37.3079,0.94008
+kodim17,ISO800,wavelet,GAT + unbiased,38.4806,37.316,0.940136
+kodim17,ISO800,wavelet,"GAT (est. a,b) + unbiased",38.3622,37.3036,0.943332
+kodim17,ISO800,bilateral,naive,38.6318,37.5485,0.94807
+kodim17,ISO800,bilateral,GAT + algebraic,38.5931,37.4368,0.944217
+kodim17,ISO800,bilateral,GAT + unbiased,38.5958,37.4479,0.944264
+kodim17,ISO800,bilateral,"GAT (est. a,b) + unbiased",38.8863,37.7383,0.948723
+kodim17,ISO800,nlm,naive,37.8437,36.0229,0.925465
+kodim17,ISO800,nlm,GAT + algebraic,38.0723,37.0055,0.941422
+kodim17,ISO800,nlm,GAT + unbiased,38.074,37.0205,0.941472
+kodim17,ISO800,nlm,"GAT (est. a,b) + unbiased",38.5268,37.4689,0.945906
+kodim17,ISO3200,noisy,none,30.6229,28.9725,0.716138
+kodim17,ISO3200,gaussian,naive,31.1808,29.5668,0.737972
+kodim17,ISO3200,gaussian,GAT + algebraic,31.1814,29.5364,0.737397
+kodim17,ISO3200,gaussian,GAT + unbiased,31.1801,29.6072,0.738716
+kodim17,ISO3200,gaussian,"GAT (est. a,b) + unbiased",31.7479,30.3578,0.770756
+kodim17,ISO3200,wiener_local,naive,33.996,32.9104,0.870207
+kodim17,ISO3200,wiener_local,GAT + algebraic,34.4869,33.0946,0.874999
+kodim17,ISO3200,wiener_local,GAT + unbiased,34.5047,33.1364,0.87532
+kodim17,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",34.4551,33.1248,0.876567
+kodim17,ISO3200,wavelet,naive,33.9328,32.488,0.862099
+kodim17,ISO3200,wavelet,GAT + algebraic,34.0736,32.7802,0.86549
+kodim17,ISO3200,wavelet,GAT + unbiased,34.0927,32.8133,0.865844
+kodim17,ISO3200,wavelet,"GAT (est. a,b) + unbiased",34.0712,32.825,0.868836
+kodim17,ISO3200,bilateral,naive,33.3781,32.5932,0.854848
+kodim17,ISO3200,bilateral,GAT + algebraic,33.7483,32.2595,0.845281
+kodim17,ISO3200,bilateral,GAT + unbiased,33.7577,32.3145,0.84596
+kodim17,ISO3200,bilateral,"GAT (est. a,b) + unbiased",34.1152,32.8058,0.86212
+kodim17,ISO3200,nlm,naive,33.1386,31.9359,0.84886
+kodim17,ISO3200,nlm,GAT + algebraic,34.3446,33.0685,0.883336
+kodim17,ISO3200,nlm,GAT + unbiased,34.3615,33.1118,0.883472
+kodim17,ISO3200,nlm,"GAT (est. a,b) + unbiased",34.6234,33.47,0.888427
+kodim17,ISO12800,noisy,none,23.7342,21.1489,0.374167
+kodim17,ISO12800,gaussian,naive,27.3726,25.1119,0.547953
+kodim17,ISO12800,gaussian,GAT + algebraic,27.328,24.7651,0.53964
+kodim17,ISO12800,gaussian,GAT + unbiased,27.3627,25.041,0.544693
+kodim17,ISO12800,gaussian,"GAT (est. a,b) + unbiased",27.3647,25.0394,0.544625
+kodim17,ISO12800,wiener_local,naive,29.1744,28.2703,0.716948
+kodim17,ISO12800,wiener_local,GAT + algebraic,30.0239,28.02,0.723954
+kodim17,ISO12800,wiener_local,GAT + unbiased,30.1269,28.2127,0.726399
+kodim17,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",29.9804,28.0797,0.718885
+kodim17,ISO12800,wavelet,naive,30.0231,28.5263,0.735969
+kodim17,ISO12800,wavelet,GAT + algebraic,30.0559,28.4814,0.745242
+kodim17,ISO12800,wavelet,GAT + unbiased,30.1529,28.6624,0.747409
+kodim17,ISO12800,wavelet,"GAT (est. a,b) + unbiased",30.1785,28.6037,0.740527
+kodim17,ISO12800,bilateral,naive,29.9091,28.8131,0.727742
+kodim17,ISO12800,bilateral,GAT + algebraic,30.2801,28.2066,0.712736
+kodim17,ISO12800,bilateral,GAT + unbiased,30.3644,28.3771,0.715736
+kodim17,ISO12800,bilateral,"GAT (est. a,b) + unbiased",30.2894,28.3249,0.711639
+kodim17,ISO12800,nlm,naive,30.2021,28.8725,0.750576
+kodim17,ISO12800,nlm,GAT + algebraic,31.0302,29.4808,0.773201
+kodim17,ISO12800,nlm,GAT + unbiased,31.1402,29.5171,0.772974
+kodim17,ISO12800,nlm,"GAT (est. a,b) + unbiased",31.1314,29.4816,0.770964
+kodim17,"ISO12800, exposure ×0.2",noisy,none,27.7637,12.2927,0.0803001
+kodim17,"ISO12800, exposure ×0.2",gaussian,naive,31.5866,15.0222,0.141337
+kodim17,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.4094,14.658,0.134877
+kodim17,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,32.0514,15.0921,0.139477
+kodim17,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.0771,15.0641,0.139113
+kodim17,"ISO12800, exposure ×0.2",wiener_local,naive,37.4906,21.6936,0.387337
+kodim17,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,36.5555,19.2529,0.330108
+kodim17,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,37.4895,20.0756,0.343569
+kodim17,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.9753,19.4931,0.315802
+kodim17,"ISO12800, exposure ×0.2",wavelet,naive,40.0973,24.4896,0.584578
+kodim17,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,39.0557,22.3471,0.525488
+kodim17,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,39.8176,23.821,0.542548
+kodim17,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",39.0648,22.4249,0.447897
+kodim17,"ISO12800, exposure ×0.2",bilateral,naive,36.4812,19.9881,0.307084
+kodim17,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.9088,18.7356,0.274208
+kodim17,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.6146,19.3999,0.285361
+kodim17,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.4133,19.1247,0.273102
+kodim17,"ISO12800, exposure ×0.2",nlm,naive,39.6368,24.4615,0.510235
+kodim17,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,38.9798,22.3615,0.428148
+kodim17,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,39.5424,23.0324,0.440468
+kodim17,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",39.2553,22.5739,0.411166
+kodim18,ISO800,noisy,none,39.729,34.1365,0.882331
+kodim18,ISO800,gaussian,naive,39.4806,34.2863,0.893101
+kodim18,ISO800,gaussian,GAT + algebraic,39.4117,34.5195,0.892932
+kodim18,ISO800,gaussian,GAT + unbiased,39.4207,34.5696,0.893626
+kodim18,ISO800,gaussian,"GAT (est. a,b) + unbiased",32.4248,32.259,0.912015
+kodim18,ISO800,wiener_local,naive,40.5249,35.5881,0.925731
+kodim18,ISO800,wiener_local,GAT + algebraic,40.8048,36.3571,0.937015
+kodim18,ISO800,wiener_local,GAT + unbiased,40.8114,36.3819,0.937118
+kodim18,ISO800,wiener_local,"GAT (est. a,b) + unbiased",39.1563,32.9973,0.875803
+kodim18,ISO800,wavelet,naive,40.0508,34.957,0.901942
+kodim18,ISO800,wavelet,GAT + algebraic,40.1598,35.0693,0.90555
+kodim18,ISO800,wavelet,GAT + unbiased,40.1641,35.1237,0.906153
+kodim18,ISO800,wavelet,"GAT (est. a,b) + unbiased",33.6383,32.3741,0.907876
+kodim18,ISO800,bilateral,naive,40.6061,36.2492,0.938448
+kodim18,ISO800,bilateral,GAT + algebraic,41.2109,36.0514,0.93131
+kodim18,ISO800,bilateral,GAT + unbiased,41.2154,36.0909,0.931585
+kodim18,ISO800,bilateral,"GAT (est. a,b) + unbiased",38.3262,33.5027,0.907702
+kodim18,ISO800,nlm,naive,40.1781,34.5854,0.904581
+kodim18,ISO800,nlm,GAT + algebraic,40.4757,35.8618,0.936166
+kodim18,ISO800,nlm,GAT + unbiased,40.4777,35.9114,0.936367
+kodim18,ISO800,nlm,"GAT (est. a,b) + unbiased",38.3864,31.915,0.849049
+kodim18,ISO3200,noisy,none,33.184,26.6875,0.638021
+kodim18,ISO3200,gaussian,naive,33.5439,27.2113,0.659605
+kodim18,ISO3200,gaussian,GAT + algebraic,33.5377,27.1837,0.658151
+kodim18,ISO3200,gaussian,GAT + unbiased,33.5662,27.3401,0.661885
+kodim18,ISO3200,gaussian,"GAT (est. a,b) + unbiased",30.197,28.278,0.753574
+kodim18,ISO3200,wiener_local,naive,34.8191,31.1492,0.841047
+kodim18,ISO3200,wiener_local,GAT + algebraic,35.1908,30.672,0.825203
+kodim18,ISO3200,wiener_local,GAT + unbiased,35.2207,30.786,0.826938
+kodim18,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",34.7062,30.2242,0.818917
+kodim18,ISO3200,wavelet,naive,33.9237,28.3022,0.70599
+kodim18,ISO3200,wavelet,GAT + algebraic,34.2292,28.9358,0.740842
+kodim18,ISO3200,wavelet,GAT + unbiased,34.2595,29.0875,0.744203
+kodim18,ISO3200,wavelet,"GAT (est. a,b) + unbiased",31.167,28.9466,0.793269
+kodim18,ISO3200,bilateral,naive,34.6576,30.9525,0.820592
+kodim18,ISO3200,bilateral,GAT + algebraic,35.393,29.9026,0.783248
+kodim18,ISO3200,bilateral,GAT + unbiased,35.4212,30.0374,0.785838
+kodim18,ISO3200,bilateral,"GAT (est. a,b) + unbiased",34.7053,30.6377,0.840364
+kodim18,ISO3200,nlm,naive,34.4241,30.2944,0.825527
+kodim18,ISO3200,nlm,GAT + algebraic,34.8979,30.6982,0.850673
+kodim18,ISO3200,nlm,GAT + unbiased,34.9203,30.7902,0.851037
+kodim18,ISO3200,nlm,"GAT (est. a,b) + unbiased",34.6131,30.1037,0.814089
+kodim18,ISO12800,noisy,none,25.7109,19.1768,0.330507
+kodim18,ISO12800,gaussian,naive,27.4441,21.6722,0.425396
+kodim18,ISO12800,gaussian,GAT + algebraic,27.3072,21.5065,0.418557
+kodim18,ISO12800,gaussian,GAT + unbiased,27.5257,21.7908,0.42408
+kodim18,ISO12800,gaussian,"GAT (est. a,b) + unbiased",24.7753,23.1637,0.535818
+kodim18,ISO12800,wiener_local,naive,28.9235,25.8856,0.661442
+kodim18,ISO12800,wiener_local,GAT + algebraic,29.2806,24.6501,0.59315
+kodim18,ISO12800,wiener_local,GAT + unbiased,29.4593,24.9646,0.601494
+kodim18,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",29.4193,24.6668,0.583747
+kodim18,ISO12800,wavelet,naive,27.9985,22.1981,0.435386
+kodim18,ISO12800,wavelet,GAT + algebraic,28.0425,23.0584,0.491592
+kodim18,ISO12800,wavelet,GAT + unbiased,28.2077,23.4087,0.500842
+kodim18,ISO12800,wavelet,"GAT (est. a,b) + unbiased",27.3955,23.4649,0.51675
+kodim18,ISO12800,bilateral,naive,29.4993,26.0188,0.627413
+kodim18,ISO12800,bilateral,GAT + algebraic,30.0623,24.8597,0.569219
+kodim18,ISO12800,bilateral,GAT + unbiased,30.2442,25.1353,0.577728
+kodim18,ISO12800,bilateral,"GAT (est. a,b) + unbiased",29.9626,24.6166,0.555308
+kodim18,ISO12800,nlm,naive,28.7866,26.3349,0.697013
+kodim18,ISO12800,nlm,GAT + algebraic,29.7449,26.2143,0.669316
+kodim18,ISO12800,nlm,GAT + unbiased,29.8549,26.3587,0.672523
+kodim18,ISO12800,nlm,"GAT (est. a,b) + unbiased",29.8949,26.1453,0.658365
+kodim18,"ISO12800, exposure ×0.2",noisy,none,28.6948,12.7706,0.131269
+kodim18,"ISO12800, exposure ×0.2",gaussian,naive,32.3064,14.5506,0.164875
+kodim18,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,32.069,14.6118,0.165538
+kodim18,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,33.6213,14.502,0.163785
+kodim18,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",33.6887,14.5233,0.164032
+kodim18,"ISO12800, exposure ×0.2",wiener_local,naive,35.8146,18.3252,0.265192
+kodim18,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,35.1116,17.1255,0.225632
+kodim18,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,36.4161,17.577,0.235584
+kodim18,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.3272,17.5244,0.235268
+kodim18,"ISO12800, exposure ×0.2",wavelet,naive,36.3043,18.6323,0.281999
+kodim18,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,35.2673,17.2958,0.228648
+kodim18,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,35.9774,18.1448,0.247058
+kodim18,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",36.1079,17.8248,0.233827
+kodim18,"ISO12800, exposure ×0.2",bilateral,naive,35.6497,17.2637,0.228831
+kodim18,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.1186,17.0181,0.21864
+kodim18,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.3288,17.1341,0.22107
+kodim18,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.3436,17.0822,0.21965
+kodim18,"ISO12800, exposure ×0.2",nlm,naive,36.3306,20.9658,0.389435
+kodim18,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,37.2008,19.0743,0.277212
+kodim18,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,37.8661,19.9436,0.303412
+kodim18,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",37.8327,19.8861,0.301091
+kodim19,ISO800,noisy,none,34.722,36.0666,0.924428
+kodim19,ISO800,gaussian,naive,35.0994,36.4345,0.931345
+kodim19,ISO800,gaussian,GAT + algebraic,35.0956,36.4721,0.931355
+kodim19,ISO800,gaussian,GAT + unbiased,35.0978,36.4745,0.931425
+kodim19,ISO800,gaussian,"GAT (est. a,b) + unbiased",35.0974,36.471,0.931526
+kodim19,ISO800,wiener_local,naive,35.5003,36.577,0.949078
+kodim19,ISO800,wiener_local,GAT + algebraic,35.7134,37.5334,0.958004
+kodim19,ISO800,wiener_local,GAT + unbiased,35.7155,37.5371,0.958014
+kodim19,ISO800,wiener_local,"GAT (est. a,b) + unbiased",35.0901,36.973,0.949186
+kodim19,ISO800,wavelet,naive,35.3866,36.6139,0.948062
+kodim19,ISO800,wavelet,GAT + algebraic,35.512,37.0744,0.943055
+kodim19,ISO800,wavelet,GAT + unbiased,35.5132,37.0788,0.943107
+kodim19,ISO800,wavelet,"GAT (est. a,b) + unbiased",34.2704,36.1489,0.945571
+kodim19,ISO800,bilateral,naive,35.8184,37.3618,0.959922
+kodim19,ISO800,bilateral,GAT + algebraic,35.8096,37.5583,0.955577
+kodim19,ISO800,bilateral,GAT + unbiased,35.8102,37.5642,0.955604
+kodim19,ISO800,bilateral,"GAT (est. a,b) + unbiased",35.8167,37.7078,0.96014
+kodim19,ISO800,nlm,naive,35.3686,36.7396,0.947453
+kodim19,ISO800,nlm,GAT + algebraic,35.552,37.5404,0.961365
+kodim19,ISO800,nlm,GAT + unbiased,35.5517,37.5486,0.96138
+kodim19,ISO800,nlm,"GAT (est. a,b) + unbiased",35.3517,37.2929,0.951294
+kodim19,ISO3200,noisy,none,28.5265,29.6875,0.777581
+kodim19,ISO3200,gaussian,naive,29.5194,30.6976,0.851895
+kodim19,ISO3200,gaussian,GAT + algebraic,29.0517,30.2254,0.792937
+kodim19,ISO3200,gaussian,GAT + unbiased,29.052,30.2624,0.79364
+kodim19,ISO3200,gaussian,"GAT (est. a,b) + unbiased",29.4641,31.054,0.853341
+kodim19,ISO3200,wiener_local,naive,30.0903,31.7912,0.89562
+kodim19,ISO3200,wiener_local,GAT + algebraic,30.4313,32.2241,0.89229
+kodim19,ISO3200,wiener_local,GAT + unbiased,30.4403,32.2425,0.892478
+kodim19,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",30.2548,32.1829,0.901271
+kodim19,ISO3200,wavelet,naive,30.2801,31.7268,0.865827
+kodim19,ISO3200,wavelet,GAT + algebraic,30.3521,31.8999,0.855345
+kodim19,ISO3200,wavelet,GAT + unbiased,30.359,31.9208,0.855763
+kodim19,ISO3200,wavelet,"GAT (est. a,b) + unbiased",30.1937,31.9125,0.865644
+kodim19,ISO3200,bilateral,naive,30.6716,31.9936,0.903554
+kodim19,ISO3200,bilateral,GAT + algebraic,30.5593,32.1473,0.873139
+kodim19,ISO3200,bilateral,GAT + unbiased,30.5628,32.1758,0.873519
+kodim19,ISO3200,bilateral,"GAT (est. a,b) + unbiased",30.5356,32.4399,0.901554
+kodim19,ISO3200,nlm,naive,30.3676,32.3061,0.901829
+kodim19,ISO3200,nlm,GAT + algebraic,30.629,32.7662,0.916335
+kodim19,ISO3200,nlm,GAT + unbiased,30.6306,32.7974,0.916442
+kodim19,ISO3200,nlm,"GAT (est. a,b) + unbiased",31.2061,33.3544,0.913366
+kodim19,ISO12800,noisy,none,21.9569,22.3178,0.525038
+kodim19,ISO12800,gaussian,naive,24.6526,25.9291,0.712073
+kodim19,ISO12800,gaussian,GAT + algebraic,24.9646,25.7032,0.640963
+kodim19,ISO12800,gaussian,GAT + unbiased,24.9889,25.8286,0.643639
+kodim19,ISO12800,gaussian,"GAT (est. a,b) + unbiased",24.5901,26.1778,0.712948
+kodim19,ISO12800,wiener_local,naive,24.8361,26.7344,0.772215
+kodim19,ISO12800,wiener_local,GAT + algebraic,25.3157,26.7293,0.761638
+kodim19,ISO12800,wiener_local,GAT + unbiased,25.3546,26.8002,0.762776
+kodim19,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",25.3179,26.6044,0.750898
+kodim19,ISO12800,wavelet,naive,25.3642,26.7493,0.710961
+kodim19,ISO12800,wavelet,GAT + algebraic,25.7194,26.9585,0.70463
+kodim19,ISO12800,wavelet,GAT + unbiased,25.7543,27.0434,0.706713
+kodim19,ISO12800,wavelet,"GAT (est. a,b) + unbiased",25.7158,26.886,0.699096
+kodim19,ISO12800,bilateral,naive,25.5723,27.2964,0.767458
+kodim19,ISO12800,bilateral,GAT + algebraic,25.8478,27.2152,0.745961
+kodim19,ISO12800,bilateral,GAT + unbiased,25.8894,27.2401,0.747192
+kodim19,ISO12800,bilateral,"GAT (est. a,b) + unbiased",25.8662,27.079,0.739486
+kodim19,ISO12800,nlm,naive,25.7152,28.0869,0.811977
+kodim19,ISO12800,nlm,GAT + algebraic,27.4092,29.0936,0.826933
+kodim19,ISO12800,nlm,GAT + unbiased,27.4429,29.119,0.82674
+kodim19,ISO12800,nlm,"GAT (est. a,b) + unbiased",27.3836,28.8909,0.819492
+kodim19,"ISO12800, exposure ×0.2",noisy,none,26.8097,12.7985,0.198227
+kodim19,"ISO12800, exposure ×0.2",gaussian,naive,30.5496,15.9448,0.291591
+kodim19,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,30.4218,15.4713,0.281582
+kodim19,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,30.7351,15.9735,0.287508
+kodim19,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",31.5589,16.7429,0.319654
+kodim19,"ISO12800, exposure ×0.2",wiener_local,naive,33.1512,20.8695,0.421962
+kodim19,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,33.2569,19.2161,0.361301
+kodim19,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,33.6066,19.7036,0.369889
+kodim19,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",33.3653,19.0817,0.350164
+kodim19,"ISO12800, exposure ×0.2",wavelet,naive,34.7096,22.0001,0.488101
+kodim19,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,34.5355,21.2345,0.448079
+kodim19,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,34.8173,21.7753,0.457515
+kodim19,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",34.5243,20.853,0.41239
+kodim19,"ISO12800, exposure ×0.2",bilateral,naive,33.5684,20.6096,0.401814
+kodim19,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,33.5313,19.2792,0.367326
+kodim19,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,33.8529,19.7507,0.373803
+kodim19,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",33.7101,19.3667,0.362206
+kodim19,"ISO12800, exposure ×0.2",nlm,naive,35.3673,23.1816,0.584997
+kodim19,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,35.4725,22.2612,0.498748
+kodim19,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,35.7565,22.5261,0.505693
+kodim19,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",35.6504,22.0492,0.474662
+kodim20,ISO800,noisy,none,32.0856,36.3292,0.904512
+kodim20,ISO800,gaussian,naive,32.5951,36.706,0.913886
+kodim20,ISO800,gaussian,GAT + algebraic,32.5897,36.7731,0.91377
+kodim20,ISO800,gaussian,GAT + unbiased,32.5905,36.8241,0.914315
+kodim20,ISO800,gaussian,"GAT (est. a,b) + unbiased",32.5924,36.8028,0.914383
+kodim20,ISO800,wiener_local,naive,35.7458,37.9538,0.952143
+kodim20,ISO800,wiener_local,GAT + algebraic,36.5141,39.3973,0.958516
+kodim20,ISO800,wiener_local,GAT + unbiased,36.5159,39.4339,0.95872
+kodim20,ISO800,wiener_local,"GAT (est. a,b) + unbiased",36.4862,39.1228,0.957153
+kodim20,ISO800,wavelet,naive,33.9792,36.6475,0.937852
+kodim20,ISO800,wavelet,GAT + algebraic,33.9014,37.7594,0.932713
+kodim20,ISO800,wavelet,GAT + unbiased,33.9024,37.8133,0.933192
+kodim20,ISO800,wavelet,"GAT (est. a,b) + unbiased",34.2864,37.9916,0.943316
+kodim20,ISO800,bilateral,naive,34.9614,38.4105,0.952586
+kodim20,ISO800,bilateral,GAT + algebraic,35.6089,38.9077,0.95182
+kodim20,ISO800,bilateral,GAT + unbiased,35.6099,38.9549,0.952131
+kodim20,ISO800,bilateral,"GAT (est. a,b) + unbiased",35.7683,39.3327,0.95853
+kodim20,ISO800,nlm,naive,36.1335,36.4124,0.940587
+kodim20,ISO800,nlm,GAT + algebraic,37.3975,39.5206,0.963113
+kodim20,ISO800,nlm,GAT + unbiased,37.3995,39.5638,0.963228
+kodim20,ISO800,nlm,"GAT (est. a,b) + unbiased",37.4326,38.6567,0.955506
+kodim20,ISO3200,noisy,none,25.9665,29.6938,0.721336
+kodim20,ISO3200,gaussian,naive,28.7543,31.2612,0.832261
+kodim20,ISO3200,gaussian,GAT + algebraic,26.5205,30.1826,0.741231
+kodim20,ISO3200,gaussian,GAT + unbiased,26.5225,30.2658,0.743029
+kodim20,ISO3200,gaussian,"GAT (est. a,b) + unbiased",26.5229,30.2721,0.742952
+kodim20,ISO3200,wiener_local,naive,30.4624,33.1793,0.884125
+kodim20,ISO3200,wiener_local,GAT + algebraic,31.7182,33.9039,0.89303
+kodim20,ISO3200,wiener_local,GAT + unbiased,31.7262,34.0232,0.894479
+kodim20,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",31.6103,34.3483,0.899965
+kodim20,ISO3200,wavelet,naive,29.0024,31.644,0.848533
+kodim20,ISO3200,wavelet,GAT + algebraic,29.5995,32.4054,0.843278
+kodim20,ISO3200,wavelet,GAT + unbiased,29.606,32.508,0.84504
+kodim20,ISO3200,wavelet,"GAT (est. a,b) + unbiased",29.7419,32.8,0.859551
+kodim20,ISO3200,bilateral,naive,31.2779,33.6696,0.903892
+kodim20,ISO3200,bilateral,GAT + algebraic,30.1932,32.9861,0.857727
+kodim20,ISO3200,bilateral,GAT + unbiased,30.1977,33.0922,0.859318
+kodim20,ISO3200,bilateral,"GAT (est. a,b) + unbiased",30.1052,33.7537,0.870936
+kodim20,ISO3200,nlm,naive,32.2123,32.8822,0.899347
+kodim20,ISO3200,nlm,GAT + algebraic,33.784,34.836,0.927601
+kodim20,ISO3200,nlm,GAT + unbiased,33.7932,34.9469,0.928261
+kodim20,ISO3200,nlm,"GAT (est. a,b) + unbiased",33.6816,35.0225,0.929674
+kodim20,ISO12800,noisy,none,19.6303,23.0519,0.434879
+kodim20,ISO12800,gaussian,naive,25.5926,27.0159,0.743549
+kodim20,ISO12800,gaussian,GAT + algebraic,23.1697,25.8095,0.592234
+kodim20,ISO12800,gaussian,GAT + unbiased,23.2013,25.8914,0.597746
+kodim20,ISO12800,gaussian,"GAT (est. a,b) + unbiased",23.2038,25.9013,0.597548
+kodim20,ISO12800,wiener_local,naive,24.7891,28.2942,0.726565
+kodim20,ISO12800,wiener_local,GAT + algebraic,27.9122,28.3287,0.80373
+kodim20,ISO12800,wiener_local,GAT + unbiased,27.9879,28.531,0.808309
+kodim20,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",27.7405,28.8892,0.811661
+kodim20,ISO12800,wavelet,naive,24.5855,27.0395,0.707908
+kodim20,ISO12800,wavelet,GAT + algebraic,26.0033,27.361,0.741054
+kodim20,ISO12800,wavelet,GAT + unbiased,26.0579,27.5024,0.746349
+kodim20,ISO12800,wavelet,"GAT (est. a,b) + unbiased",25.9827,27.6405,0.746958
+kodim20,ISO12800,bilateral,naive,25.7369,28.8639,0.753976
+kodim20,ISO12800,bilateral,GAT + algebraic,27.2715,28.5972,0.771902
+kodim20,ISO12800,bilateral,GAT + unbiased,27.3299,28.7077,0.776526
+kodim20,ISO12800,bilateral,"GAT (est. a,b) + unbiased",27.2016,28.917,0.777404
+kodim20,ISO12800,nlm,naive,27.0211,29.1462,0.806008
+kodim20,ISO12800,nlm,GAT + algebraic,30.2627,29.929,0.863799
+kodim20,ISO12800,nlm,GAT + unbiased,30.3608,30.1895,0.86744
+kodim20,ISO12800,nlm,"GAT (est. a,b) + unbiased",30.1928,30.4984,0.875922
+kodim20,"ISO12800, exposure ×0.2",noisy,none,25.2279,14.7811,0.137702
+kodim20,"ISO12800, exposure ×0.2",gaussian,naive,29.0133,17.9491,0.242854
+kodim20,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,28.9341,17.7123,0.230131
+kodim20,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,29.1141,17.8543,0.24179
+kodim20,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",29.1233,17.8549,0.241
+kodim20,"ISO12800, exposure ×0.2",wiener_local,naive,32.6638,22.2161,0.440516
+kodim20,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,34.6353,21.4983,0.516821
+kodim20,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,35.0917,21.6558,0.536613
+kodim20,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",34.6513,21.5317,0.512408
+kodim20,"ISO12800, exposure ×0.2",wavelet,naive,34.8418,22.0464,0.593069
+kodim20,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,35.4917,21.8984,0.636313
+kodim20,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,35.8868,22.1664,0.6553
+kodim20,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",35.6984,22.0925,0.622427
+kodim20,"ISO12800, exposure ×0.2",bilateral,naive,32.8714,21.9526,0.424534
+kodim20,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,33.5663,21.1651,0.426964
+kodim20,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,33.8497,21.165,0.447954
+kodim20,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",33.6575,21.1117,0.435871
+kodim20,"ISO12800, exposure ×0.2",nlm,naive,35.6176,23.7471,0.597169
+kodim20,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,37.4824,23.4588,0.660681
+kodim20,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,38.007,23.5785,0.676601
+kodim20,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",37.7441,23.5724,0.656888
+kodim21,ISO800,noisy,none,35.4096,35.7568,0.915301
+kodim21,ISO800,gaussian,naive,35.8263,36.114,0.92334
+kodim21,ISO800,gaussian,GAT + algebraic,35.8121,36.1777,0.923352
+kodim21,ISO800,gaussian,GAT + unbiased,35.8142,36.1874,0.923467
+kodim21,ISO800,gaussian,"GAT (est. a,b) + unbiased",35.8204,36.1521,0.92345
+kodim21,ISO800,wiener_local,naive,37.0897,35.4226,0.945179
+kodim21,ISO800,wiener_local,GAT + algebraic,37.6357,37.5328,0.95684
+kodim21,ISO800,wiener_local,GAT + unbiased,37.6382,37.5413,0.956863
+kodim21,ISO800,wiener_local,"GAT (est. a,b) + unbiased",37.5668,36.6472,0.952183
+kodim21,ISO800,wavelet,naive,36.4714,35.5393,0.94177
+kodim21,ISO800,wavelet,GAT + algebraic,36.4644,36.6947,0.936568
+kodim21,ISO800,wavelet,GAT + unbiased,36.4659,36.7071,0.936659
+kodim21,ISO800,wavelet,"GAT (est. a,b) + unbiased",36.6323,36.3397,0.943095
+kodim21,ISO800,bilateral,naive,37.1441,36.2418,0.953926
+kodim21,ISO800,bilateral,GAT + algebraic,37.3253,37.2875,0.952829
+kodim21,ISO800,bilateral,GAT + unbiased,37.3263,37.3011,0.952879
+kodim21,ISO800,bilateral,"GAT (est. a,b) + unbiased",37.4518,36.9855,0.95586
+kodim21,ISO800,nlm,naive,36.879,35.257,0.939033
+kodim21,ISO800,nlm,GAT + algebraic,37.5387,37.3672,0.958899
+kodim21,ISO800,nlm,GAT + unbiased,37.5382,37.3908,0.958945
+kodim21,ISO800,nlm,"GAT (est. a,b) + unbiased",37.5501,36.7526,0.952402
+kodim21,ISO3200,noisy,none,29.2047,29.0399,0.750308
+kodim21,ISO3200,gaussian,naive,30.7068,30.3201,0.84105
+kodim21,ISO3200,gaussian,GAT + algebraic,29.7353,29.5856,0.767971
+kodim21,ISO3200,gaussian,GAT + unbiased,29.7361,29.6657,0.769069
+kodim21,ISO3200,gaussian,"GAT (est. a,b) + unbiased",29.9578,29.9375,0.793125
+kodim21,ISO3200,wiener_local,naive,31.8393,30.921,0.881166
+kodim21,ISO3200,wiener_local,GAT + algebraic,32.5497,31.9852,0.891888
+kodim21,ISO3200,wiener_local,GAT + unbiased,32.5606,32.03,0.892236
+kodim21,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",32.5988,31.9935,0.897413
+kodim21,ISO3200,wavelet,naive,31.3066,30.6519,0.849418
+kodim21,ISO3200,wavelet,GAT + algebraic,31.5005,31.2195,0.846789
+kodim21,ISO3200,wavelet,GAT + unbiased,31.5104,31.2726,0.847473
+kodim21,ISO3200,wavelet,"GAT (est. a,b) + unbiased",31.5821,31.2328,0.858248
+kodim21,ISO3200,bilateral,naive,32.1534,30.9183,0.889201
+kodim21,ISO3200,bilateral,GAT + algebraic,31.9718,31.5501,0.864439
+kodim21,ISO3200,bilateral,GAT + unbiased,31.978,31.6114,0.865044
+kodim21,ISO3200,bilateral,"GAT (est. a,b) + unbiased",32.2848,32.0376,0.884432
+kodim21,ISO3200,nlm,naive,31.6609,30.5593,0.881386
+kodim21,ISO3200,nlm,GAT + algebraic,32.5901,31.7525,0.912193
+kodim21,ISO3200,nlm,GAT + unbiased,32.5949,31.8417,0.912524
+kodim21,ISO3200,nlm,"GAT (est. a,b) + unbiased",32.7516,31.9781,0.911189
+kodim21,ISO12800,noisy,none,22.5291,21.6496,0.47061
+kodim21,ISO12800,gaussian,naive,26.3384,25.748,0.713351
+kodim21,ISO12800,gaussian,GAT + algebraic,25.6789,24.7172,0.601967
+kodim21,ISO12800,gaussian,GAT + unbiased,25.7236,24.9077,0.60521
+kodim21,ISO12800,gaussian,"GAT (est. a,b) + unbiased",25.7303,24.9534,0.606025
+kodim21,ISO12800,wiener_local,naive,26.4575,26.1162,0.723608
+kodim21,ISO12800,wiener_local,GAT + algebraic,27.5505,26.1631,0.758279
+kodim21,ISO12800,wiener_local,GAT + unbiased,27.6283,26.2928,0.75976
+kodim21,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",27.6094,26.4961,0.762143
+kodim21,ISO12800,wavelet,naive,26.635,25.9086,0.692685
+kodim21,ISO12800,wavelet,GAT + algebraic,26.9629,25.938,0.708938
+kodim21,ISO12800,wavelet,GAT + unbiased,27.0264,26.0922,0.711433
+kodim21,ISO12800,wavelet,"GAT (est. a,b) + unbiased",27.0217,26.1905,0.716808
+kodim21,ISO12800,bilateral,naive,27.1423,26.8605,0.734681
+kodim21,ISO12800,bilateral,GAT + algebraic,27.7378,26.6908,0.739065
+kodim21,ISO12800,bilateral,GAT + unbiased,27.8148,26.7676,0.740396
+kodim21,ISO12800,bilateral,"GAT (est. a,b) + unbiased",27.8085,26.9193,0.743339
+kodim21,ISO12800,nlm,naive,26.5735,26.2647,0.75462
+kodim21,ISO12800,nlm,GAT + algebraic,28.4795,27.2029,0.810346
+kodim21,ISO12800,nlm,GAT + unbiased,28.5639,27.2905,0.810197
+kodim21,ISO12800,nlm,"GAT (est. a,b) + unbiased",28.5375,27.3853,0.80986
+kodim21,"ISO12800, exposure ×0.2",noisy,none,27.1417,12.6617,0.15884
+kodim21,"ISO12800, exposure ×0.2",gaussian,naive,30.9008,15.6944,0.236502
+kodim21,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,30.7473,15.3023,0.228551
+kodim21,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,31.1836,15.6839,0.233477
+kodim21,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.0897,16.5482,0.274551
+kodim21,"ISO12800, exposure ×0.2",wiener_local,naive,34.4981,20.5629,0.39609
+kodim21,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,34.8437,19.1147,0.383066
+kodim21,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,35.4446,19.5816,0.392527
+kodim21,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",35.1541,19.2127,0.373835
+kodim21,"ISO12800, exposure ×0.2",wavelet,naive,36.4458,21.5645,0.513912
+kodim21,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,36.0296,20.611,0.497834
+kodim21,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,36.4579,21.2494,0.508324
+kodim21,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",36.1909,20.7156,0.457768
+kodim21,"ISO12800, exposure ×0.2",bilateral,naive,34.6083,20.0273,0.371156
+kodim21,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,34.6028,18.9913,0.349265
+kodim21,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,35.1015,19.3696,0.357328
+kodim21,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",34.9652,19.1738,0.348464
+kodim21,"ISO12800, exposure ×0.2",nlm,naive,35.9932,22.0606,0.49824
+kodim21,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,36.7498,21.2652,0.496654
+kodim21,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,37.1788,21.5086,0.502864
+kodim21,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",37.0605,21.3211,0.481111
+kodim22,ISO800,noisy,none,37.7372,35.0301,0.910258
+kodim22,ISO800,gaussian,naive,38.0901,35.4417,0.918634
+kodim22,ISO800,gaussian,GAT + algebraic,38.0575,35.5024,0.918494
+kodim22,ISO800,gaussian,GAT + unbiased,38.0607,35.5304,0.918858
+kodim22,ISO800,gaussian,"GAT (est. a,b) + unbiased",38.0595,35.537,0.919026
+kodim22,ISO800,wiener_local,naive,38.5525,35.5846,0.923074
+kodim22,ISO800,wiener_local,GAT + algebraic,39.2054,36.753,0.944558
+kodim22,ISO800,wiener_local,GAT + unbiased,39.2101,36.7633,0.944603
+kodim22,ISO800,wiener_local,"GAT (est. a,b) + unbiased",38.9638,36.5171,0.938806
+kodim22,ISO800,wavelet,naive,38.4569,36.0675,0.93424
+kodim22,ISO800,wavelet,GAT + algebraic,38.6559,36.1486,0.931625
+kodim22,ISO800,wavelet,GAT + unbiased,38.6591,36.1733,0.931884
+kodim22,ISO800,wavelet,"GAT (est. a,b) + unbiased",38.408,36.1722,0.936499
+kodim22,ISO800,bilateral,naive,38.6875,36.5466,0.942828
+kodim22,ISO800,bilateral,GAT + algebraic,39.1322,36.606,0.942298
+kodim22,ISO800,bilateral,GAT + unbiased,39.1352,36.6254,0.942428
+kodim22,ISO800,bilateral,"GAT (est. a,b) + unbiased",39.3288,36.8434,0.946188
+kodim22,ISO800,nlm,naive,37.9403,34.7969,0.902857
+kodim22,ISO800,nlm,GAT + algebraic,38.8488,36.2661,0.942553
+kodim22,ISO800,nlm,GAT + unbiased,38.8496,36.2921,0.942674
+kodim22,ISO800,nlm,"GAT (est. a,b) + unbiased",38.8907,36.3837,0.939369
+kodim22,ISO3200,noisy,none,31.4104,27.8746,0.712031
+kodim22,ISO3200,gaussian,naive,31.9312,28.4825,0.732185
+kodim22,ISO3200,gaussian,GAT + algebraic,31.9292,28.4308,0.730958
+kodim22,ISO3200,gaussian,GAT + unbiased,31.9307,28.5714,0.733743
+kodim22,ISO3200,gaussian,"GAT (est. a,b) + unbiased",32.1074,30.4237,0.814822
+kodim22,ISO3200,wiener_local,naive,33.2372,31.4374,0.839521
+kodim22,ISO3200,wiener_local,GAT + algebraic,34.1422,31.4605,0.845466
+kodim22,ISO3200,wiener_local,GAT + unbiased,34.1568,31.5311,0.846479
+kodim22,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",33.9861,31.44,0.843163
+kodim22,ISO3200,wavelet,naive,32.8951,30.522,0.81037
+kodim22,ISO3200,wavelet,GAT + algebraic,33.4645,30.637,0.813209
+kodim22,ISO3200,wavelet,GAT + unbiased,33.4776,30.7432,0.815168
+kodim22,ISO3200,wavelet,"GAT (est. a,b) + unbiased",33.4121,30.8419,0.820922
+kodim22,ISO3200,bilateral,naive,33.0819,31.6954,0.848501
+kodim22,ISO3200,bilateral,GAT + algebraic,33.9277,30.9358,0.824862
+kodim22,ISO3200,bilateral,GAT + unbiased,33.9375,31.0375,0.826533
+kodim22,ISO3200,bilateral,"GAT (est. a,b) + unbiased",34.4458,31.9187,0.855236
+kodim22,ISO3200,nlm,naive,32.4722,30.7491,0.812887
+kodim22,ISO3200,nlm,GAT + algebraic,34.0946,31.4841,0.860082
+kodim22,ISO3200,nlm,GAT + unbiased,34.105,31.5531,0.860466
+kodim22,ISO3200,nlm,"GAT (est. a,b) + unbiased",34.5061,31.9418,0.856658
+kodim22,ISO12800,noisy,none,24.3457,19.9878,0.382589
+kodim22,ISO12800,gaussian,naive,27.434,23.2528,0.515548
+kodim22,ISO12800,gaussian,GAT + algebraic,27.316,22.9219,0.505502
+kodim22,ISO12800,gaussian,GAT + unbiased,27.4239,23.2546,0.51179
+kodim22,ISO12800,gaussian,"GAT (est. a,b) + unbiased",27.4313,23.2778,0.51254
+kodim22,ISO12800,wiener_local,naive,27.7245,26.4384,0.644489
+kodim22,ISO12800,wiener_local,GAT + algebraic,28.9594,25.6634,0.630774
+kodim22,ISO12800,wiener_local,GAT + unbiased,29.0724,25.9501,0.636338
+kodim22,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",29.0545,26.1095,0.643186
+kodim22,ISO12800,wavelet,naive,27.6858,25.0516,0.582119
+kodim22,ISO12800,wavelet,GAT + algebraic,28.4987,25.0674,0.60239
+kodim22,ISO12800,wavelet,GAT + unbiased,28.5957,25.4273,0.609593
+kodim22,ISO12800,wavelet,"GAT (est. a,b) + unbiased",28.6234,25.5011,0.611299
+kodim22,ISO12800,bilateral,naive,28.6425,27.1042,0.673379
+kodim22,ISO12800,bilateral,GAT + algebraic,29.518,26.0918,0.636688
+kodim22,ISO12800,bilateral,GAT + unbiased,29.6388,26.3627,0.642354
+kodim22,ISO12800,bilateral,"GAT (est. a,b) + unbiased",29.639,26.4618,0.646137
+kodim22,ISO12800,nlm,naive,27.6087,27.089,0.679452
+kodim22,ISO12800,nlm,GAT + algebraic,30.3171,27.5471,0.6982
+kodim22,ISO12800,nlm,GAT + unbiased,30.4313,27.6962,0.699936
+kodim22,ISO12800,nlm,"GAT (est. a,b) + unbiased",30.4149,27.8134,0.706567
+kodim22,"ISO12800, exposure ×0.2",noisy,none,28.0853,12.6164,0.123533
+kodim22,"ISO12800, exposure ×0.2",gaussian,naive,31.8385,14.7685,0.176493
+kodim22,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.6258,14.6077,0.173003
+kodim22,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,32.685,14.808,0.175002
+kodim22,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",32.7318,14.8056,0.175031
+kodim22,"ISO12800, exposure ×0.2",wiener_local,naive,35.4204,19.3381,0.297155
+kodim22,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,35.3788,17.7275,0.265715
+kodim22,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,36.4656,18.4403,0.277623
+kodim22,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.2091,18.1865,0.26906
+kodim22,"ISO12800, exposure ×0.2",wavelet,naive,36.6514,20.3896,0.367191
+kodim22,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,36.2893,18.6423,0.318493
+kodim22,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,36.884,19.8902,0.341062
+kodim22,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",36.7263,19.0847,0.301506
+kodim22,"ISO12800, exposure ×0.2",bilateral,naive,35.4953,18.2479,0.269279
+kodim22,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.2694,17.6351,0.256036
+kodim22,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.2425,18.0866,0.263037
+kodim22,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.1275,17.9443,0.257486
+kodim22,"ISO12800, exposure ×0.2",nlm,naive,36.9631,22.5202,0.439124
+kodim22,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,37.6702,20.2898,0.354515
+kodim22,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,38.3233,21.2826,0.372658
+kodim22,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",38.2785,21.0141,0.359185
+kodim23,ISO800,noisy,none,35.5057,35.5417,0.865637
+kodim23,ISO800,gaussian,naive,36.0352,36.0927,0.879109
+kodim23,ISO800,gaussian,GAT + algebraic,36.0351,36.0859,0.87898
+kodim23,ISO800,gaussian,GAT + unbiased,36.0352,36.1042,0.8792
+kodim23,ISO800,gaussian,"GAT (est. a,b) + unbiased",36.0347,36.1068,0.879293
+kodim23,ISO800,wiener_local,naive,37.466,38.5762,0.943964
+kodim23,ISO800,wiener_local,GAT + algebraic,38.4131,38.9998,0.947399
+kodim23,ISO800,wiener_local,GAT + unbiased,38.4159,39.0066,0.947317
+kodim23,ISO800,wiener_local,"GAT (est. a,b) + unbiased",38.628,39.204,0.950054
+kodim23,ISO800,wavelet,naive,37.132,37.7557,0.925693
+kodim23,ISO800,wavelet,GAT + algebraic,37.6704,38.0378,0.926139
+kodim23,ISO800,wavelet,GAT + unbiased,37.6723,38.0507,0.926168
+kodim23,ISO800,wavelet,"GAT (est. a,b) + unbiased",37.6646,38.1976,0.933311
+kodim23,ISO800,bilateral,naive,37.0649,38.4677,0.940682
+kodim23,ISO800,bilateral,GAT + algebraic,37.8387,38.2854,0.935052
+kodim23,ISO800,bilateral,GAT + unbiased,37.8399,38.2988,0.935023
+kodim23,ISO800,bilateral,"GAT (est. a,b) + unbiased",38.1607,38.5872,0.940643
+kodim23,ISO800,nlm,naive,36.6215,37.731,0.936812
+kodim23,ISO800,nlm,GAT + algebraic,38.1862,38.9488,0.95271
+kodim23,ISO800,nlm,GAT + unbiased,38.1879,38.9674,0.952636
+kodim23,ISO800,nlm,"GAT (est. a,b) + unbiased",38.6613,39.3438,0.956546
+kodim23,ISO3200,noisy,none,29.3157,28.6969,0.625623
+kodim23,ISO3200,gaussian,naive,29.8735,29.2893,0.651083
+kodim23,ISO3200,gaussian,GAT + algebraic,29.8743,29.2553,0.650307
+kodim23,ISO3200,gaussian,GAT + unbiased,29.8735,29.3568,0.652552
+kodim23,ISO3200,gaussian,"GAT (est. a,b) + unbiased",30.6907,29.9555,0.692704
+kodim23,ISO3200,wiener_local,naive,32.167,33.8092,0.859714
+kodim23,ISO3200,wiener_local,GAT + algebraic,34.0348,34.0068,0.867526
+kodim23,ISO3200,wiener_local,GAT + unbiased,34.0469,34.0783,0.868405
+kodim23,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",34.0365,34.178,0.879063
+kodim23,ISO3200,wavelet,naive,32.171,32.9535,0.824939
+kodim23,ISO3200,wavelet,GAT + algebraic,33.5116,33.5776,0.849802
+kodim23,ISO3200,wavelet,GAT + unbiased,33.5232,33.6564,0.851075
+kodim23,ISO3200,wavelet,"GAT (est. a,b) + unbiased",33.5343,33.7088,0.853821
+kodim23,ISO3200,bilateral,naive,31.5284,33.1488,0.826488
+kodim23,ISO3200,bilateral,GAT + algebraic,32.8765,32.6269,0.809707
+kodim23,ISO3200,bilateral,GAT + unbiased,32.881,32.7108,0.81129
+kodim23,ISO3200,bilateral,"GAT (est. a,b) + unbiased",33.4506,33.2397,0.837978
+kodim23,ISO3200,nlm,naive,31.0755,33.2689,0.87023
+kodim23,ISO3200,nlm,GAT + algebraic,34.5921,34.9276,0.914639
+kodim23,ISO3200,nlm,GAT + unbiased,34.6044,34.993,0.914522
+kodim23,ISO3200,nlm,"GAT (est. a,b) + unbiased",34.8855,35.2617,0.921116
+kodim23,ISO12800,noisy,none,22.6531,21.1682,0.315061
+kodim23,ISO12800,gaussian,naive,29.196,28.1342,0.670716
+kodim23,ISO12800,gaussian,GAT + algebraic,26.29,24.3877,0.462775
+kodim23,ISO12800,gaussian,GAT + unbiased,26.3446,24.6753,0.467944
+kodim23,ISO12800,gaussian,"GAT (est. a,b) + unbiased",26.3442,24.6516,0.467495
+kodim23,ISO12800,wiener_local,naive,26.9194,28.8196,0.728614
+kodim23,ISO12800,wiener_local,GAT + algebraic,29.6303,28.4312,0.743643
+kodim23,ISO12800,wiener_local,GAT + unbiased,29.7378,28.7848,0.748917
+kodim23,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",29.586,28.3946,0.733889
+kodim23,ISO12800,wavelet,naive,27.8053,28.2891,0.67293
+kodim23,ISO12800,wavelet,GAT + algebraic,29.3143,28.4297,0.740704
+kodim23,ISO12800,wavelet,GAT + unbiased,29.4045,28.8586,0.747478
+kodim23,ISO12800,wavelet,"GAT (est. a,b) + unbiased",29.4183,28.6071,0.728457
+kodim23,ISO12800,bilateral,naive,28.0135,29.1778,0.708246
+kodim23,ISO12800,bilateral,GAT + algebraic,29.5962,28.2411,0.686396
+kodim23,ISO12800,bilateral,GAT + unbiased,29.6841,28.5417,0.69251
+kodim23,ISO12800,bilateral,"GAT (est. a,b) + unbiased",29.6105,28.3383,0.684299
+kodim23,ISO12800,nlm,naive,26.936,29.6652,0.80098
+kodim23,ISO12800,nlm,GAT + algebraic,31.3042,30.8831,0.838441
+kodim23,ISO12800,nlm,GAT + unbiased,31.4279,31.1708,0.840969
+kodim23,ISO12800,nlm,"GAT (est. a,b) + unbiased",31.3175,30.8051,0.830198
+kodim23,"ISO12800, exposure ×0.2",noisy,none,27.2005,12.8267,0.087848
+kodim23,"ISO12800, exposure ×0.2",gaussian,naive,31.0076,15.5638,0.149372
+kodim23,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,30.854,15.2743,0.143591
+kodim23,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,31.4054,15.5902,0.147652
+kodim23,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",31.4192,15.575,0.147372
+kodim23,"ISO12800, exposure ×0.2",wiener_local,naive,35.0357,21.5248,0.368906
+kodim23,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,36.0304,19.5726,0.351974
+kodim23,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,36.8825,20.2976,0.366078
+kodim23,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.5055,19.8229,0.343406
+kodim23,"ISO12800, exposure ×0.2",wavelet,naive,38.2129,23.7577,0.591227
+kodim23,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,37.9571,21.687,0.566212
+kodim23,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,38.6084,23.2466,0.593943
+kodim23,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",38.244,22.1378,0.503813
+kodim23,"ISO12800, exposure ×0.2",bilateral,naive,35.1253,20.1237,0.289655
+kodim23,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.3491,19.1106,0.279026
+kodim23,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,35.9935,19.6078,0.289344
+kodim23,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",35.8456,19.4041,0.280315
+kodim23,"ISO12800, exposure ×0.2",nlm,naive,37.415,25.0856,0.595907
+kodim23,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,38.9575,22.6609,0.508578
+kodim23,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,39.6367,23.6826,0.528389
+kodim23,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",39.3732,23.1462,0.49328
+kodim24,ISO800,noisy,none,37.8601,35.4019,0.900735
+kodim24,ISO800,gaussian,naive,38.2876,35.84,0.910444
+kodim24,ISO800,gaussian,GAT + algebraic,38.2971,35.8927,0.910383
+kodim24,ISO800,gaussian,GAT + unbiased,38.2983,35.9097,0.910588
+kodim24,ISO800,gaussian,"GAT (est. a,b) + unbiased",38.2978,35.914,0.910631
+kodim24,ISO800,wiener_local,naive,39.8259,37.3119,0.943725
+kodim24,ISO800,wiener_local,GAT + algebraic,40.1774,37.8016,0.950942
+kodim24,ISO800,wiener_local,GAT + unbiased,40.1816,37.8107,0.95097
+kodim24,ISO800,wiener_local,"GAT (est. a,b) + unbiased",40.2545,37.8692,0.951708
+kodim24,ISO800,wavelet,naive,39.0894,36.9078,0.931548
+kodim24,ISO800,wavelet,GAT + algebraic,39.2314,36.9749,0.932505
+kodim24,ISO800,wavelet,GAT + unbiased,39.234,36.9889,0.93263
+kodim24,ISO800,wavelet,"GAT (est. a,b) + unbiased",39.3074,37.1441,0.936706
+kodim24,ISO800,bilateral,naive,39.8722,37.8039,0.947995
+kodim24,ISO800,bilateral,GAT + algebraic,40.1476,37.6607,0.946072
+kodim24,ISO800,bilateral,GAT + unbiased,40.1493,37.6752,0.946148
+kodim24,ISO800,bilateral,"GAT (est. a,b) + unbiased",40.3412,37.8798,0.949373
+kodim24,ISO800,nlm,naive,39.5342,37.2467,0.940547
+kodim24,ISO800,nlm,GAT + algebraic,40.0129,37.7233,0.952631
+kodim24,ISO800,nlm,GAT + unbiased,40.013,37.7413,0.952688
+kodim24,ISO800,nlm,"GAT (est. a,b) + unbiased",40.2928,38.0789,0.955508
+kodim24,ISO3200,noisy,none,31.4781,28.5632,0.695842
+kodim24,ISO3200,gaussian,naive,32.0101,29.1712,0.718446
+kodim24,ISO3200,gaussian,GAT + algebraic,32.0147,29.1366,0.717599
+kodim24,ISO3200,gaussian,GAT + unbiased,32.013,29.2364,0.719598
+kodim24,ISO3200,gaussian,"GAT (est. a,b) + unbiased",32.6037,30.5678,0.786822
+kodim24,ISO3200,wiener_local,naive,34.5858,32.672,0.859086
+kodim24,ISO3200,wiener_local,GAT + algebraic,35.1448,32.715,0.867969
+kodim24,ISO3200,wiener_local,GAT + unbiased,35.1646,32.7701,0.868567
+kodim24,ISO3200,wiener_local,"GAT (est. a,b) + unbiased",35.0618,32.6905,0.872287
+kodim24,ISO3200,wavelet,naive,33.8493,31.6943,0.820394
+kodim24,ISO3200,wavelet,GAT + algebraic,34.1029,31.9923,0.836555
+kodim24,ISO3200,wavelet,GAT + unbiased,34.1198,32.0538,0.837544
+kodim24,ISO3200,wavelet,"GAT (est. a,b) + unbiased",34.1084,32.1162,0.841203
+kodim24,ISO3200,bilateral,naive,34.161,32.4661,0.844723
+kodim24,ISO3200,bilateral,GAT + algebraic,34.6807,32.0058,0.835653
+kodim24,ISO3200,bilateral,GAT + unbiased,34.69,32.083,0.836773
+kodim24,ISO3200,bilateral,"GAT (est. a,b) + unbiased",35.3713,33.0041,0.869924
+kodim24,ISO3200,nlm,naive,34.3686,32.6518,0.858924
+kodim24,ISO3200,nlm,GAT + algebraic,35.5489,33.3235,0.894589
+kodim24,ISO3200,nlm,GAT + unbiased,35.5604,33.3889,0.894866
+kodim24,ISO3200,nlm,"GAT (est. a,b) + unbiased",35.8834,33.8561,0.899774
+kodim24,ISO12800,noisy,none,24.452,20.4729,0.351603
+kodim24,ISO12800,gaussian,naive,27.7558,24.2372,0.514242
+kodim24,ISO12800,gaussian,GAT + algebraic,27.7127,23.8726,0.504148
+kodim24,ISO12800,gaussian,GAT + unbiased,27.7774,24.2177,0.510839
+kodim24,ISO12800,gaussian,"GAT (est. a,b) + unbiased",27.779,24.2101,0.510664
+kodim24,ISO12800,wiener_local,naive,29.4317,27.7486,0.683396
+kodim24,ISO12800,wiener_local,GAT + algebraic,30.0521,27.0634,0.689328
+kodim24,ISO12800,wiener_local,GAT + unbiased,30.1761,27.3221,0.692979
+kodim24,ISO12800,wiener_local,"GAT (est. a,b) + unbiased",30.0991,27.2093,0.687621
+kodim24,ISO12800,wavelet,naive,29.3901,26.9903,0.646613
+kodim24,ISO12800,wavelet,GAT + algebraic,29.4183,26.9711,0.680207
+kodim24,ISO12800,wavelet,GAT + unbiased,29.5141,27.2764,0.685205
+kodim24,ISO12800,wavelet,"GAT (est. a,b) + unbiased",29.5415,27.1599,0.676015
+kodim24,ISO12800,bilateral,naive,30.131,28.3196,0.701083
+kodim24,ISO12800,bilateral,GAT + algebraic,30.5329,27.4298,0.680722
+kodim24,ISO12800,bilateral,GAT + unbiased,30.6433,27.6655,0.684958
+kodim24,ISO12800,bilateral,"GAT (est. a,b) + unbiased",30.6033,27.6022,0.681292
+kodim24,ISO12800,nlm,naive,30.3797,28.8544,0.73801
+kodim24,ISO12800,nlm,GAT + algebraic,31.4458,28.9996,0.761434
+kodim24,ISO12800,nlm,GAT + unbiased,31.5695,29.1548,0.762344
+kodim24,ISO12800,nlm,"GAT (est. a,b) + unbiased",31.5374,29.1202,0.760861
+kodim24,"ISO12800, exposure ×0.2",noisy,none,28.1388,12.3145,0.0903862
+kodim24,"ISO12800, exposure ×0.2",gaussian,naive,31.9201,14.6352,0.139048
+kodim24,"ISO12800, exposure ×0.2",gaussian,GAT + algebraic,31.7082,14.358,0.135057
+kodim24,"ISO12800, exposure ×0.2",gaussian,GAT + unbiased,32.6445,14.7345,0.138172
+kodim24,"ISO12800, exposure ×0.2",gaussian,"GAT (est. a,b) + unbiased",33.53,15.4432,0.170048
+kodim24,"ISO12800, exposure ×0.2",wiener_local,naive,37.0503,20.5069,0.331955
+kodim24,"ISO12800, exposure ×0.2",wiener_local,GAT + algebraic,36.1453,18.2919,0.281774
+kodim24,"ISO12800, exposure ×0.2",wiener_local,GAT + unbiased,37.2269,19.1518,0.295544
+kodim24,"ISO12800, exposure ×0.2",wiener_local,"GAT (est. a,b) + unbiased",36.8216,18.6238,0.272634
+kodim24,"ISO12800, exposure ×0.2",wavelet,naive,38.7921,22.7561,0.494505
+kodim24,"ISO12800, exposure ×0.2",wavelet,GAT + algebraic,37.6758,20.4123,0.424108
+kodim24,"ISO12800, exposure ×0.2",wavelet,GAT + unbiased,38.3229,21.8458,0.446605
+kodim24,"ISO12800, exposure ×0.2",wavelet,"GAT (est. a,b) + unbiased",37.8194,20.4506,0.35038
+kodim24,"ISO12800, exposure ×0.2",bilateral,naive,36.3327,18.8728,0.265883
+kodim24,"ISO12800, exposure ×0.2",bilateral,GAT + algebraic,35.774,17.9497,0.241731
+kodim24,"ISO12800, exposure ×0.2",bilateral,GAT + unbiased,36.6811,18.6125,0.251683
+kodim24,"ISO12800, exposure ×0.2",bilateral,"GAT (est. a,b) + unbiased",36.521,18.3589,0.241248
+kodim24,"ISO12800, exposure ×0.2",nlm,naive,38.6582,23.4463,0.458847
+kodim24,"ISO12800, exposure ×0.2",nlm,GAT + algebraic,38.6312,21.25,0.380718
+kodim24,"ISO12800, exposure ×0.2",nlm,GAT + unbiased,39.2667,22.067,0.397005
+kodim24,"ISO12800, exposure ×0.2",nlm,"GAT (est. a,b) + unbiased",39.0265,21.5706,0.367008
