@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -16,10 +17,11 @@ SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-RESULTS = ROOT / "results"
+RESULTS = Path(os.environ.get("DENOISE_RESULTS_DIR", ROOT / "results"))  # override only for code-path checks
 DATA = ROOT / "data"
 CLEAN_DIR = DATA / "clean"
-REAL_DIR = DATA / "real"
+# DENOISE_REAL_DIR points experiment 04 at another folder (used to check its code paths)
+REAL_DIR = Path(os.environ.get("DENOISE_REAL_DIR", DATA / "real"))
 
 SEED = 42
 
@@ -38,7 +40,7 @@ def save_table(df, name: str) -> Path:
     RESULTS.mkdir(parents=True, exist_ok=True)
     path = RESULTS / name
     df.to_csv(path, index=False, float_format="%.6g")
-    print(f"  saved {path.relative_to(ROOT)}")
+    print(f"  saved {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}")
     return path
 
 
@@ -48,7 +50,7 @@ def save_figure(fig: plt.Figure, name: str) -> Path:
     path = RESULTS / name
     fig.savefig(path, dpi=150, bbox_inches="tight")
     plt.close(fig)
-    print(f"  saved {path.relative_to(ROOT)}")
+    print(f"  saved {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}")
     return path
 
 

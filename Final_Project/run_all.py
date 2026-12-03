@@ -20,6 +20,7 @@ EXPERIMENTS = [
     "01_noise_analysis.py",
     "03_param_tuning.py",  # before 02: 02 evaluates the parameters tuned here on the test set
     "02_benchmark_synthetic.py",
+    "04_real_photos.py",
 ]
 
 
